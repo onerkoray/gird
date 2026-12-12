@@ -20,7 +20,7 @@ EDGAR-sector-checks	44036	SELECT sum(n) FROM reconciliations WHERE check_name='s
 UCDP-aggregate-checks	187272	SELECT sum(n) FROM reconciliations WHERE check_name LIKE 'official_%'
 UCDP-explicit-zeros	150	SELECT count(*) FROM obs WHERE vid=626 AND series='UCDP_SB' AND yr=2020 AND nano=0
 MPD-2010-coverage	165	SELECT count(*) FROM obs WHERE vid=634 AND yr=2010 AND series='MPD_PC_2011'
-Held-cells	119	SELECT count(*) FROM quality
+Held-cells-v7	119	SELECT count(*) FROM quality WHERE vid<800
 ICP-2011-overlap	187	SELECT count(*) FROM matched WHERE series='ICP_GDP_PPP_PC' AND yr=2011
 ICP-2017-overlap	184	SELECT count(*) FROM matched WHERE series='ICP_GDP_PPP_PC' AND yr=2017
 ICP-China-2017-revision	600446173183	SELECT new_n-old_n FROM matched WHERE series='ICP_GDP_PPP_PC' AND m49=156 AND yr=2017
@@ -30,3 +30,10 @@ EO-nonhistorical-leakage	0	SELECT count(*) FROM eligible e JOIN vintage v ON v.i
 GEP-2020-June-delta	-7700000000	SELECT new_n-old_n FROM matched WHERE series='GEP_GDP' AND yr=2020 AND m49=-109 AND new_id=752
 GEP-annual-archive	34	SELECT count(*) FROM vintage WHERE family='GEP'
 Growth-three-series	3	SELECT count(distinct producer) FROM distribution_check WHERE iso='USA' AND yr=2025 AND series IN ('ngdp_rpch','EO_GDPV_ANNPCT','GEP_GDP')
+WDI-annual-editions	27	SELECT count(*) FROM vintage WHERE family='WDI'
+PRIMAP-CC-BY-editions	10	SELECT count(*) FROM vintage WHERE family='PRIMAP'
+WDI-Turkey-unemployment-2005-in-2026	10636000000	SELECT nano FROM obs o JOIN area USING(m49) WHERE series='WDI_SL_UEM_TOTL_ZS' AND iso='TUR' AND yr=2005 AND vid=827
+WDI-single-precision-restored	407230	SELECT count(*) FROM obs o JOIN metadata m ON m.id=o.meta WHERE o.vid BETWEEN 801 AND 827 AND json_extract(m.info,'$.float32_restored_from') IS NOT NULL
+WDI-redistribution-kept-out	0	SELECT count(*) FROM eligible WHERE series IN ('WDI_SP_POP_TOTL','WDI_SP_DYN_IMRT_IN','WDI_SI_POV_GINI')
+PRIMAP-India-CO2-2019-third-party-2.6.1	2800000000000000	SELECT nano FROM obs o JOIN area USING(m49) WHERE series='PRIMAP_HISTTP_CO2' AND iso='IND' AND yr=2019 AND vid=910
+Held-cells-v8	1	SELECT count(*) FROM quality WHERE vid>=800

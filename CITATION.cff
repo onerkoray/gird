@@ -7,7 +7,7 @@ authors:
     given-names: "Koray"
     orcid: "https://orcid.org/0009-0005-8730-3577"
 license: Apache-2.0
-version: 0.7.0
+version: 0.8.0
 date-released: "2026-12-12"
 abstract: "GIRD follows estimates for a fixed place and reference year across successive publications from international producers. Every observation keeps the hash of its source file and a locator inside it."
 keywords:
@@ -49,3 +49,26 @@ references:
     end: 264
     year: 2017
     doi: "10.1257/mac.20150153"
+  - type: article
+    title: "The PRIMAP-hist national historical emissions time series"
+    authors:
+      - family-names: Gütschow
+        given-names: Johannes
+      - family-names: Jeffery
+        given-names: M. Louise
+      - family-names: Gieseke
+        given-names: Robert
+      - family-names: Gebel
+        given-names: Ronja
+      - family-names: Stevens
+        given-names: David
+      - family-names: Krapp
+        given-names: Mario
+      - family-names: Rocha
+        given-names: Marcia
+    journal: "Earth System Science Data"
+    volume: 8
+    start: 571
+    end: 603
+    year: 2016
+    doi: "10.5194/essd-8-571-2016"

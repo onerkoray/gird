@@ -8,15 +8,18 @@ use std::{
     path::PathBuf,
 };
 
-const HELP:&str="GIRD 0.7.0
+const HELP:&str="GIRD 0.8.0
 gird [--db PATH] catalog
 gird [--db PATH] as-of GCP_FOSSIL_CO2 CHN 2020 2023-11-20
 gird [--db PATH] history GCP_FOSSIL_CO2 CHN 2020
 gird [--db PATH] explore --domain debt --top-revisions 20 [--series DT.DOD.DECT.CD]
+Domains: debt population climate governance welfare health macro education labour energy environment food trade
 gird [--db PATH] triangle ngdp_rpch EGY [2020]
 gird [--db PATH] compare-producers mortality EGY [2020]
 gird [--db PATH] compare-producers population EGY [2015]
 gird [--db PATH] compare-producers growth USA [2025]
+gird [--db PATH] compare-producers infant TUR [2015]
+gird [--db PATH] compare-producers emissions IND [2019]
 gird [--db PATH] revisions GEP_GDP WLD 2020
 gird [--db PATH] benchmarks
 Output is tab-separated. The default database is gird.sqlite beside the executable or in the current directory.";
@@ -74,6 +77,12 @@ fn explore(db: &Connection, args: &[String]) -> Result<()> {
         "welfare" => "gini_disp",
         "health" => "U5MR",
         "macro" => "ngdp_rpch",
+        "education" => "WDI_SE_PRM_ENRR",
+        "labour" => "WDI_SL_UEM_TOTL_ZS",
+        "energy" => "WDI_EG_ELC_ACCS_ZS",
+        "environment" => "WDI_AG_LND_FRST_ZS",
+        "food" => "WDI_SN_ITK_DEFC_ZS",
+        "trade" => "WDI_NE_EXP_GNFS_ZS",
         _ => bail!("Unknown domain. See catalog"),
     };
     if s.is_empty() {
@@ -118,7 +127,14 @@ fn compare(db: &Connection, kind: &str, iso: &str, y: Option<i32>) -> Result<()>
         "mortality" => ("U5MR", "SH_DYN_MORT", "WPP_U5MR", 2020),
         "population" => ("WPP_MID", "WPP_JAN", "PWT_POP", 2015),
         "growth" => ("ngdp_rpch", "EO_GDPV_ANNPCT", "GEP_GDP", 2025),
-        _ => bail!("Use mortality, population or growth"),
+        "infant" => ("IMR", "WDI_SP_DYN_IMRT_IN", "IMR", 2015),
+        "emissions" => (
+            "GCP_FOSSIL_CO2",
+            "PRIMAP_HISTCR_CO2",
+            "PRIMAP_HISTTP_CO2",
+            2019,
+        ),
+        _ => bail!("Use mortality, population, growth, infant or emissions"),
     };
     let mut st=db.prepare("select distinct producer from distribution_check where series in (?1,?2,?3) and iso=?4 and yr=?5")?;
     let groups = st
@@ -216,8 +232,8 @@ fn run(mut args: Vec<String>) -> Result<()> {
     let db = Connection::open_with_flags(&path, OpenFlags::SQLITE_OPEN_READ_ONLY)
         .with_context(|| format!("Cannot open {}", path.display()))?;
     ensure!(
-        db.query_row("PRAGMA user_version", [], |r| r.get::<_, i32>(0))? == 7,
-        "Expected schema 7"
+        db.query_row("PRAGMA user_version", [], |r| r.get::<_, i32>(0))? == 8,
+        "Expected schema 8"
     );
     db.execute_batch("pragma query_only=on; pragma cache_size=-64000;")?;
     match args[0].as_str() {

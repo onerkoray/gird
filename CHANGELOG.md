@@ -6,6 +6,11 @@
 - Documented the two economies outside the fixed ICP sample and the 173-economy result.
 - Stated the leave-one-out range instead of a robustness claim and placed GIRD next to the WDI Database Archives and ALFRED.
 - Added related work: Johnson et al. (2013) and Deaton and Aten (2017).
+- Version 8 sources: 27 annual WDI Database Archives editions (2000–2026) for 18 series across education, labour, health, energy, environment, climate, food, macroeconomics, trade, population and welfare; 10 PRIMAP-hist releases (2.2–2.6.1) for CO2, CH4 and N2O under two scenarios. 2,976,750 observations, 37 edition records, 24 series.
+- gird_v8.py builds and replays version 8 from the locked 0.7 database. v8.sql sets user_version 8. The Rust client requires schema 8 and adds six explore domains and two producer comparisons (infant, emissions).
+- 32-bit storage noise in WDI archive prints is restored to the shortest decimal; the original string is kept.
+- v8_studies.py: WDI revisions by series with a precision-aware materiality rule, and CO2 revisions by producer.
+- Seven new benchmarks; the held-cell benchmark is split into version 7 and version 8 counts.
 
 ## 0.7.0 · 12 December 2026
 

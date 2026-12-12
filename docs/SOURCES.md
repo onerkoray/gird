@@ -32,3 +32,10 @@ No upstream organization has reviewed or endorsed these transformations. Publica
 - World Bank, [Global Economic Prospects](https://www.worldbank.org/en/publication/global-economic-prospects), January and June issues from 2010 through June 2026. GDP growth summaries in three archive files and four PDF downloads. © World Bank, respective years.
 
 Exact retrieval URLs, file hashes, member names and identifiers are recorded in macro.json. Keep attribution with derived material. Original files retain the terms of their respective publishers. See [World Bank data terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) and [OECD terms](https://www.oecd.org/en/about/terms-conditions.html). No publisher has reviewed or endorsed the derived comparisons.
+
+## Version 8 additions
+
+- World Bank, [WDI Database Archives](https://datacatalog.worldbank.org/search/dataset/0038555/wdi-database-archives), API source 57, versions 2000-04 to 2026-07 (one per year). © World Bank, [CC BY 4.0](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets). Each series keeps the credit of its original producer: UNESCO Institute for Statistics, ILO, UN Population Division, the UN Maternal Mortality Estimation Inter-Agency Group, UN IGME, IEA, FAO, IMF and the World Bank.
+- Gütschow, J., Jeffery, M. L., Gieseke, R., Gebel, R., Stevens, D., Krapp, M. and Rocha, M. (2016), The PRIMAP-hist national historical emissions time series, [Earth System Science Data 8, 571–603](https://doi.org/10.5194/essd-8-571-2016). Data releases 2.2 to 2.6.1 on Zenodo, each cited by its own DOI in v8.json. CC BY 4.0.
+
+See [V8.md](V8.md) for the selection rules and limits.

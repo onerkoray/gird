@@ -36,3 +36,7 @@ This build was exercised at 3.48 million observations. The acquisition path runs
 macro.py verifies 35 files in macro.json before running the ICP, OECD and GEP adapters. The upgrade path copies a locked version 6 database and applies macro.sql to the copy. The replay path attaches the supplied database read-only and reconstructs the new observations in memory using the same area dimension. It compares decoded signatures and metadata independently of their surrogate identifiers. macro.sql adds forecast and currency screening to audit_pairs and real GDP growth to distribution_check. The Rust client requires SQLite user_version 7.
 
 macro_studies.py generates nine tables. raw_ranks.py checks decimal values in the supplied cohort directly against ICP JSON. verify.py additionally builds the cohort and counts order reversals using integer comparisons in SQLite.
+
+## Version 8
+
+gird_v8.py verifies the files in v8.json, copies the locked version 7 database and applies v8.sql. The adapters wdi.py and primap.py yield the same tuple as the version 7 adapters. Catalog rows record the original producer and whether WDI is a compilation or a redistribution channel. v8.sql sets SQLite user_version 8, adds the two families to the audit rules and extends distribution_check with infant mortality, population, GDP growth and CO2 comparators. The Rust client requires user_version 8. See [V8.md](V8.md).
