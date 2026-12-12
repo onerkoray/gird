@@ -40,3 +40,7 @@ macro_studies.py generates nine tables. raw_ranks.py checks decimal values in th
 ## Version 8
 
 gird_v8.py verifies the files in v8.json, copies the locked version 7 database and applies v8.sql. The adapters wdi.py and primap.py yield the same tuple as the version 7 adapters. Catalog rows record the original producer and whether WDI is a compilation or a redistribution channel. v8.sql sets SQLite user_version 8, adds the two families to the audit rules and extends distribution_check with infant mortality, population, GDP growth and CO2 comparators. The Rust client requires user_version 8. See [V8.md](V8.md).
+
+## Version 9
+
+extension.py holds the build and replay machinery shared by gird_v8.py and gird_v9.py: digest checks, vintage and route rows, the common observation contract, catalog profiles and field-by-field replay. gird_v9.py loads 55 ILO snapshots from v9.json onto the locked 0.8 database. v9.sql sets user_version 9, adds ILO to the audit rules with a forecast rule read from the edition year in the label, and extends distribution_check with ILO and WDI labour series. The Rust client requires user_version 9. See [V9.md](V9.md).

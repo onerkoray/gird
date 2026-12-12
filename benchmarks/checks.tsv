@@ -37,3 +37,8 @@ WDI-single-precision-restored	407230	SELECT count(*) FROM obs o JOIN metadata m 
 WDI-redistribution-kept-out	0	SELECT count(*) FROM eligible WHERE series IN ('WDI_SP_POP_TOTL','WDI_SP_DYN_IMRT_IN','WDI_SI_POV_GINI')
 PRIMAP-India-CO2-2019-third-party-2.6.1	2800000000000000	SELECT nano FROM obs o JOIN area USING(m49) WHERE series='PRIMAP_HISTTP_CO2' AND iso='IND' AND yr=2019 AND vid=910
 Held-cells-v8	1	SELECT count(*) FROM quality WHERE vid>=800
+ILO-snapshots	55	SELECT count(*) FROM vintage WHERE family='ILO'
+ILO-South-Africa-unemployment-2019-Nov-2022	25540000000	SELECT nano FROM obs o JOIN area USING(m49) JOIN vintage v ON v.id=o.vid WHERE series='ILO_UNE_RT_15' AND iso='ZAF' AND yr=2019 AND v.label='ILO-UNE-2022-11@2022-12-19'
+ILO-nowcasts-kept-out	0	SELECT count(*) FROM eligible e JOIN vintage v ON v.id=e.old_id WHERE v.family='ILO' AND e.yr>=cast(substr(v.label,9,4) as int)
+WDI-2023-reproduces-ILO-Nov-2022	0	SELECT count(*) FROM obs w JOIN obs i ON (i.m49,i.yr)=(w.m49,w.yr) JOIN vintage v ON v.id=i.vid WHERE w.series='WDI_SL_UEM_TOTL_ZS' AND w.vid=824 AND i.series='ILO_UNE_RT_15' AND v.label='ILO-UNE-2022-11@2023-02-27' AND w.yr<=2021 AND abs(w.nano-i.nano)>1000000
+Held-cells-v9	0	SELECT count(*) FROM quality WHERE vid>1000

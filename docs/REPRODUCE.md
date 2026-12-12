@@ -42,3 +42,13 @@ python verify.py ../data ../parquet
 ~~~
 
 A cold build of version 8 starts from the locked 0.7 database (docs/identity-0.7.json lists its table digests): `python gird_v8.py GIRD-0.7.0/data/gird.sqlite ../inputs-v8 --upgrade-to new.sqlite`.
+
+## Version 9
+
+~~~sh
+python fetch_v9.py ../inputs-v9                                      # ILO snapshots from the DBnomics git archive
+python gird_v9.py ../data/gird.sqlite ../inputs-v9                   # replay the version 9 rows
+python gird_v9.py GIRD-0.8.0/data/gird.sqlite ../inputs-v9 --upgrade-to new.sqlite
+~~~
+
+identity.json now holds the version 9 digests; docs/identity-0.8.json and docs/identity-0.7.json keep the earlier ones.

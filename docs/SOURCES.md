@@ -39,3 +39,10 @@ Exact retrieval URLs, file hashes, member names and identifiers are recorded in 
 - Gütschow, J., Jeffery, M. L., Gieseke, R., Gebel, R., Stevens, D., Krapp, M. and Rocha, M. (2016), The PRIMAP-hist national historical emissions time series, [Earth System Science Data 8, 571–603](https://doi.org/10.5194/essd-8-571-2016). Data releases 2.2 to 2.6.1 on Zenodo, each cited by its own DOI in v8.json. CC BY 4.0.
 
 See [V8.md](V8.md) for the selection rules and limits.
+
+## Version 9 additions
+
+- International Labour Organization, ILO modelled estimates (ILOEST), [ILOSTAT](https://ilostat.ilo.org/data/), CC BY 4.0. Unemployment rate, labour force participation rate and employment-to-population ratio, editions May 2017 to November 2023.
+- Earlier ILO editions are read from the [DBnomics](https://db.nomics.world/) git archive of ILOSTAT, [dbnomics-json-data/ilo-json-data](https://git.nomics.world/dbnomics-json-data/ilo-json-data). Each GIRD vintage records the commit it was read from. DBnomics is maintained by CEPREMAP; it has not reviewed GIRD.
+
+See [V9.md](V9.md).

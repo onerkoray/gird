@@ -1,5 +1,14 @@
 # Change log
 
+## 0.9.0 · unreleased
+
+- ILO modelled estimates as a primary source: 55 snapshots (July 2018 to December 2023) of the unemployment rate (15+ and 15–24), the labour force participation rate and the employment-to-population ratio, read from the DBnomics git archive of ILOSTAT. 470,182 observations.
+- Snapshots are kept per commit because ILO edition labels do not identify a fixed set of values.
+- extension.py: build and replay machinery shared by versions 8 and 9. gird_v8.py now uses it; its replay still passes against the 0.8 database.
+- v9.sql: user_version 9, ILO nowcasts and projections classified as forecast_or_current.
+- v9_studies.py: ILO revisions, and the ILO snapshot each WDI edition reproduces (exact match, 29–165 days later, for WDI 2019–2023).
+- Rust client: schema 9, compare-producers unemployment. Five new benchmarks (43). Four new Python tests (41).
+
 ## 0.8.0 · 12 December 2026
 
 - Added Apache-2.0 licence, citation and security files and Cargo metadata.

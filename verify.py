@@ -38,10 +38,10 @@ def audit(data, parquet=None):
         "SQLite structure and references",
     )
     check(
-        rows("select count(*),count(distinct domain) from catalog") == [(143, 13)],
+        rows("select count(*),count(distinct domain) from catalog") == [(147, 13)],
         "Thirteen domains",
     )
-    check(scalar("select count(*) from obs") == 6459606, "Panel size")
+    check(scalar("select count(*) from obs") == 6929788, "Panel size")
     check(
         scalar("select count(*) from obs where vid between 501 and 599") == 696014,
         "Prior expansion cells",
@@ -62,7 +62,7 @@ def audit(data, parquet=None):
     )
     check(
         scalar(
-            "select count(*) from obs join catalog using(series) where channel='redistribution' and vid>=801"
+            "select count(*) from obs join catalog using(series) where channel='redistribution' and vid between 801 and 999"
         )
         == 506651,
         "WDI redistribution kept for lineage",
@@ -224,11 +224,15 @@ def audit(data, parquet=None):
         "Macro extension size",
     )
     check(
-        scalar("select count(*) from obs where vid>=801") == 2976750,
+        scalar("select count(*) from obs where vid between 801 and 999") == 2976750,
         "Version 8 extension size",
     )
-    check(scalar("select count(*) from edges") == 279, "Edition graph")
-    check(scalar("select count(*) from vintage") == 314, "Release records")
+    check(
+        scalar("select count(*) from obs where vid>1000") == 470182,
+        "Version 9 extension size",
+    )
+    check(scalar("select count(*) from edges") == 331, "Edition graph")
+    check(scalar("select count(*) from vintage") == 369, "Release records")
     check(
         scalar("select count(*) from obs where series='GEP_GDP'") == 2860,
         "GEP summary selection",
@@ -328,7 +332,7 @@ def audit(data, parquet=None):
             ),
             "Independent DuckDB vintage-window results for 11 years",
         )
-        check(len(broad) == 143, "Parquet series")
+        check(len(broad) == 147, "Parquet series")
         for s, n, total, ty, ta, tv in broad:
             # Arbitrary precision to avoid overflow on large debt and GDP totals.
             vec = [0] * 5
@@ -342,7 +346,7 @@ def audit(data, parquet=None):
                 vec[4] += x * v
             if vec != [n, total, ty, ta, tv]:
                 raise ValueError(s)
-        check(True, "DuckDB and SQLite matched on 143 sets of five integer moments")
+        check(True, "DuckDB and SQLite matched on 147 sets of five integer moments")
 
 
 if __name__ == "__main__":

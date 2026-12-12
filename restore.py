@@ -67,6 +67,7 @@ def restore(root, out):
             "upgrade.sql",
             "macro.sql",
             "v8.sql",
+            "v9.sql",
         ]:
             db.executescript((ROOT / part).read_text(encoding="utf8"))
         db.execute("drop index by_edition")

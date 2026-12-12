@@ -8,7 +8,7 @@ use std::{
     path::PathBuf,
 };
 
-const HELP:&str="GIRD 0.8.0
+const HELP:&str="GIRD 0.9.0
 gird [--db PATH] catalog
 gird [--db PATH] as-of GCP_FOSSIL_CO2 CHN 2020 2023-11-20
 gird [--db PATH] history GCP_FOSSIL_CO2 CHN 2020
@@ -20,6 +20,7 @@ gird [--db PATH] compare-producers population EGY [2015]
 gird [--db PATH] compare-producers growth USA [2025]
 gird [--db PATH] compare-producers infant TUR [2015]
 gird [--db PATH] compare-producers emissions IND [2019]
+gird [--db PATH] compare-producers unemployment ZAF [2019]
 gird [--db PATH] revisions GEP_GDP WLD 2020
 gird [--db PATH] benchmarks
 Output is tab-separated. The default database is gird.sqlite beside the executable or in the current directory.";
@@ -134,7 +135,8 @@ fn compare(db: &Connection, kind: &str, iso: &str, y: Option<i32>) -> Result<()>
             "PRIMAP_HISTTP_CO2",
             2019,
         ),
-        _ => bail!("Use mortality, population, growth, infant or emissions"),
+        "unemployment" => ("ILO_UNE_RT_15", "WDI_SL_UEM_TOTL_ZS", "ILO_UNE_RT_15", 2019),
+        _ => bail!("Use mortality, population, growth, infant, emissions or unemployment"),
     };
     let mut st=db.prepare("select distinct producer from distribution_check where series in (?1,?2,?3) and iso=?4 and yr=?5")?;
     let groups = st
@@ -232,8 +234,8 @@ fn run(mut args: Vec<String>) -> Result<()> {
     let db = Connection::open_with_flags(&path, OpenFlags::SQLITE_OPEN_READ_ONLY)
         .with_context(|| format!("Cannot open {}", path.display()))?;
     ensure!(
-        db.query_row("PRAGMA user_version", [], |r| r.get::<_, i32>(0))? == 8,
-        "Expected schema 8"
+        db.query_row("PRAGMA user_version", [], |r| r.get::<_, i32>(0))? == 9,
+        "Expected schema 9"
     );
     db.execute_batch("pragma query_only=on; pragma cache_size=-64000;")?;
     match args[0].as_str() {

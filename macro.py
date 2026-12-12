@@ -131,6 +131,8 @@ def replay(path, inputs):
             + (ROOT / "macro.sql").read_text()
             + "\n"
             + (ROOT / "v8.sql").read_text()
+            + "\n"
+            + (ROOT / "v9.sql").read_text()
         )
         db.execute("insert into area select m49,iso,name from shipped.area")
         load(db, inputs)
