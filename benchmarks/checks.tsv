@@ -5,7 +5,7 @@ PWT-Zimbabwe-conflicts	12	SELECT count(*) FROM quarantine WHERE iso='ZWE' AND vi
 IDS-Zambia-2017-revision	7469935723000	SELECT max(CASE WHEN vid=509 THEN nano END)-max(CASE WHEN vid=502 THEN nano END) FROM obs WHERE m49=894 AND yr=2017 AND series='DT.DOD.DECT.CD'
 GCP-China-2020-revision	-33132041000	SELECT max(CASE WHEN vid=313 THEN nano END)-max(CASE WHEN vid=311 THEN nano END) FROM obs WHERE m49=156 AND yr=2020 AND series='GCP_FOSSIL_CO2'
 WPP-China-2020-Jan-revision	1437825000	SELECT max(CASE WHEN vid=545 THEN nano END)-max(CASE WHEN vid=544 THEN nano END) FROM obs WHERE m49=156 AND yr=2020 AND series='WPP_JAN'
-PIP-world-2022-parallel-lines	2920000000	SELECT max(CASE WHEN vid=431 THEN nano END)-max(CASE WHEN vid=421 THEN nano END) FROM obs WHERE m49=-109 AND yr=2022
+PIP-world-2022-parallel-lines	2920000000	SELECT max(CASE WHEN vid=431 THEN nano END)-max(CASE WHEN vid=421 THEN nano END) FROM obs WHERE series IN ('PIP_GROUP_2017','PIP_GROUP_2021') AND m49=-109 AND yr=2022
 IGME-2020-threshold-changes	3	SELECT sum(crossed) FROM mortality WHERE series='U5MR' AND yr=2020
 IGME-2020-disjoint-crossings	0	SELECT sum(crossed*disjoint) FROM mortality WHERE series='U5MR' AND yr=2020
 Egypt-IGME-SDG-lineages	1	SELECT count(distinct producer) FROM distribution_check WHERE series IN ('U5MR','SH_DYN_MORT') AND iso='EGY' AND yr=2020
