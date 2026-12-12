@@ -66,6 +66,7 @@ def restore(root, out):
             "checkpoint.sql",
             "upgrade.sql",
             "macro.sql",
+            "v8.sql",
         ]:
             db.executescript((ROOT / part).read_text(encoding="utf8"))
         db.execute("drop index by_edition")

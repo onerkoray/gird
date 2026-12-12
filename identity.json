@@ -4,36 +4,36 @@
     "sha256": "64ad8518b7587e88f6ef5061eb7f12875a445c4fc550e52e888c78e42d2e4271"
   },
   "vintage": {
-    "rows": 277,
-    "sha256": "d16e76fe119453e9573b76b91ce1d2f57352f8358799cc5cd234293435a1801a"
+    "rows": 314,
+    "sha256": "de4f4f04e53f66c9e6e859d22e59b5e863c6bf68669eb59b5eb56183c07fd36d"
   },
   "signature": {
-    "rows": 4978,
-    "sha256": "330daa32908ef370ac18027d49049bb22dbe2589fdcd07cabbe12f716d73eca0"
+    "rows": 4989,
+    "sha256": "b9d903c3feb4e15a8a871d268550dc873bb7f9a77a0ec97dda4e95c391eed055"
   },
   "metadata": {
-    "rows": 39114,
-    "sha256": "89db1b8748c6ab7d3a1ef3860f00398ac6db15e22c1bc1266363c3fc71a47e85"
+    "rows": 385630,
+    "sha256": "b6d63b5fd0f654c73cb47655e29b2c41e68283583a54a2d9e92e77dfaa0852e6"
   },
   "route": {
-    "rows": 277,
-    "sha256": "8b4d7c29d5984955b6469d5f29111816375836de271747b8925125d43b90c2da"
+    "rows": 314,
+    "sha256": "8879347aa86db3b38b6f08ab4fb1f9e704d78683872c90d9428839d57184b150"
   },
   "archive": {
     "rows": 1883,
     "sha256": "83cfb754430b2d83c7ed8651eb08a639f55de914cc88ee89a92f180c0ecefa96"
   },
   "catalog": {
-    "rows": 119,
-    "sha256": "f5de99f4dc2656b24791b54488429fe5208d5c0f21089cfbe24ed3cc841e1e61"
+    "rows": 143,
+    "sha256": "823ef4ba82ce7f2dfcffdb112aa3518402d196b60857241a9687a463aa5fa0c0"
   },
   "region": {
     "rows": 247,
     "sha256": "d081d1a366244e04220c7531679af0d2c93e01ee95ae4aaca566bdae505e062d"
   },
   "exclusions": {
-    "rows": 2101,
-    "sha256": "0b5c476fccc1b6d142d32cd58c3ec081ab7f89fecde67fe6e69aeadb533459c2"
+    "rows": 16348,
+    "sha256": "f0e9ca7d0d1b2248a0bdf5c44c528107c69cb29759fdea0c4723c56b5e96b286"
   },
   "quarantine": {
     "rows": 12,
@@ -48,19 +48,19 @@
     "sha256": "f5940c4ce7ab2e401a41d45cd638d9ddb45a9271160c89699ee1eb2a58d4c1f1"
   },
   "release_clock": {
-    "rows": 277,
-    "sha256": "b1a77b021a6bd2dff1d1ad2fab8e44bd0810580487a60907e941e21297cca2cd"
+    "rows": 314,
+    "sha256": "ef6321296252bda2fb73eab4d5a6ca137ce8d26f50489478e769004c95ae658b"
   },
   "reconciliations": {
     "rows": 45,
     "sha256": "46571a7d8dc04d40b88ac4934afb5ff59049a1403ce0b8c6c83b5f38e735d24d"
   },
   "obs": {
-    "rows": 3482856,
-    "sha256": "c1e159ff5ddd88504695dc96c03630639b70c0d9e1fac830fa4a8d2ae7c06e63"
+    "rows": 6459606,
+    "sha256": "ddeb37f423afb5593054e5342fa5a53410f4c895518a908292a2adffdb627e0e"
   },
   "quality": {
-    "rows": 119,
-    "sha256": "1d21ce06c3d7776701a5eec228dbaca35cde0a58c3ee8d2d6ae3a12c9f7fd8c5"
+    "rows": 120,
+    "sha256": "7d6143654644b224b94e47364ba40631528143323cc1dbcce4afafcc34961d18"
   }
 }

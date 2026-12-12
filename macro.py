@@ -129,18 +129,20 @@ def replay(path, inputs):
             + (ROOT / "upgrade.sql").read_text()
             + "\n"
             + (ROOT / "macro.sql").read_text()
+            + "\n"
+            + (ROOT / "v8.sql").read_text()
         )
         db.execute("insert into area select m49,iso,name from shipped.area")
         load(db, inputs)
         for t, clause in [
-            ("obs", "vid>=701"),
-            ("quality", "vid>=701"),
-            ("vintage", "id>=701"),
-            ("route", "vid>=701"),
+            ("obs", "vid between 701 and 799"),
+            ("quality", "vid between 701 and 799"),
+            ("vintage", "id between 701 and 799"),
+            ("route", "vid between 701 and 799"),
             ("catalog", "producer in ('WB_GEP','WB_ICP','OECD_EO')"),
-            ("release_clock", "vid>=701"),
-            ("exclusions", "vid>=701"),
-            ("reconciliations", "vid>=701"),
+            ("release_clock", "vid between 701 and 799"),
+            ("exclusions", "vid between 701 and 799"),
+            ("reconciliations", "vid between 701 and 799"),
         ]:
 
             def read(prefix, where):

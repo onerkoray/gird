@@ -1,6 +1,6 @@
 # Change log
 
-## Unreleased
+## 0.8.0 · 12 December 2026
 
 - Added Apache-2.0 licence, citation and security files and Cargo metadata.
 - Documented the two economies outside the fixed ICP sample and the 173-economy result.
@@ -11,6 +11,9 @@
 - 32-bit storage noise in WDI archive prints is restored to the shortest decimal; the original string is kept.
 - v8_studies.py: WDI revisions by series with a precision-aware materiality rule, and CO2 revisions by producer.
 - Seven new benchmarks; the held-cell benchmark is split into version 7 and version 8 counts.
+- The PIP world benchmark reads through the primary key; it scanned the whole panel and took minutes on Windows.
+- Parquet mirror and restore.py for version 8; identity.json holds the version 8 digests, docs/identity-0.7.json the previous ones.
+- verify.py checks version 8 counts (154 checks). macro.py replays the version 7 rows inside a version 8 database.
 
 ## 0.7.0 · 12 December 2026
 

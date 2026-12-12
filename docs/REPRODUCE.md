@@ -29,3 +29,16 @@ The audit stages a separate selection of 23 original files. Compare the output a
 ## Version 7 source replay
 
 Run `python macro.py ../data/gird.sqlite ../inputs` to check all new files and replay the three adapters. The optional route from an original version 6 database uses `python macro.py prior.sqlite ../inputs --upgrade-to new.sqlite`. The SHA-256 check requires the original SQLite bytes. Use restore.py for a standalone rebuild from this release. The combined distribution includes processed history and earlier manifests. It includes raw inputs for the version 7 extension only.
+
+## Version 8
+
+The 0.8 distribution includes the version 8 database, its Parquet mirror, the WDI archive files and the version 7 inputs. PRIMAP-hist files are not redistributed; fetch_v8.py downloads them from Zenodo and checks the publisher's MD5 before v8.json checks the SHA-256.
+
+~~~sh
+python gird_v8.py ../data/gird.sqlite ../inputs-v8            # replay the version 8 rows (needs ../inputs-v8/primap)
+python macro.py ../data/gird.sqlite ../inputs                 # replay the version 7 rows
+python restore.py ../parquet rebuilt.sqlite                   # rebuild from Parquet; identity.json holds the version 8 digests
+python verify.py ../data ../parquet
+~~~
+
+A cold build of version 8 starts from the locked 0.7 database (docs/identity-0.7.json lists its table digests): `python gird_v8.py GIRD-0.7.0/data/gird.sqlite ../inputs-v8 --upgrade-to new.sqlite`.

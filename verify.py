@@ -38,10 +38,10 @@ def audit(data, parquet=None):
         "SQLite structure and references",
     )
     check(
-        rows("select count(*),count(distinct domain) from catalog") == [(119, 7)],
-        "Seven domains",
+        rows("select count(*),count(distinct domain) from catalog") == [(143, 13)],
+        "Thirteen domains",
     )
-    check(scalar("select count(*) from obs") == 3482856, "Panel size")
+    check(scalar("select count(*) from obs") == 6459606, "Panel size")
     check(
         scalar("select count(*) from obs where vid between 501 and 599") == 696014,
         "Prior expansion cells",
@@ -50,15 +50,22 @@ def audit(data, parquet=None):
         scalar(
             "select count(distinct producer) from catalog where channel!='redistribution'"
         )
-        == 17,
+        == 27,
         "Named source families",
     )
     check(
         scalar(
-            "select count(*) from obs join catalog using(series) where channel='redistribution'"
+            "select count(*) from obs join catalog using(series) where channel='redistribution' and vid<800"
         )
         == 973367,
         "Redistribution perimeter",
+    )
+    check(
+        scalar(
+            "select count(*) from obs join catalog using(series) where channel='redistribution' and vid>=801"
+        )
+        == 506651,
+        "WDI redistribution kept for lineage",
     )
     check(
         not rows("select 1 from edges where old_id in (503,543)"),
@@ -213,11 +220,15 @@ def audit(data, parquet=None):
             )
         check(len(g) == 8, s + " independent statsmodels checks")
     check(
-        scalar("select count(*) from obs where vid>=701") == 149713,
+        scalar("select count(*) from obs where vid between 701 and 799") == 149713,
         "Macro extension size",
     )
-    check(scalar("select count(*) from edges") == 244, "Edition graph")
-    check(scalar("select count(*) from vintage") == 277, "Release records")
+    check(
+        scalar("select count(*) from obs where vid>=801") == 2976750,
+        "Version 8 extension size",
+    )
+    check(scalar("select count(*) from edges") == 279, "Edition graph")
+    check(scalar("select count(*) from vintage") == 314, "Release records")
     check(
         scalar("select count(*) from obs where series='GEP_GDP'") == 2860,
         "GEP summary selection",
@@ -317,7 +328,7 @@ def audit(data, parquet=None):
             ),
             "Independent DuckDB vintage-window results for 11 years",
         )
-        check(len(broad) == 119, "Parquet series")
+        check(len(broad) == 143, "Parquet series")
         for s, n, total, ty, ta, tv in broad:
             # Arbitrary precision to avoid overflow on large debt and GDP totals.
             vec = [0] * 5
@@ -331,7 +342,7 @@ def audit(data, parquet=None):
                 vec[4] += x * v
             if vec != [n, total, ty, ta, tv]:
                 raise ValueError(s)
-        check(True, "DuckDB and SQLite matched on 119 sets of five integer moments")
+        check(True, "DuckDB and SQLite matched on 143 sets of five integer moments")
 
 
 if __name__ == "__main__":
