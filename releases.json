@@ -1,0 +1,641 @@
+[
+  {
+    "id": 501,
+    "adapter": "ids",
+    "label": "IDS-2017",
+    "period": "2017",
+    "files": [
+      {
+        "name": "id17.zip",
+        "url": "https://databank.worldbank.org/data/download/archive/IDS_excel_2017_10.zip",
+        "sha256": "cf84d84be079fd9e394549cdd2c41c59ef71812c5d444adcee719411d2e4894e"
+      }
+    ]
+  },
+  {
+    "id": 502,
+    "adapter": "ids",
+    "label": "IDS-2018",
+    "period": "2018",
+    "files": [
+      {
+        "name": "id18.zip",
+        "url": "https://databank.worldbank.org/data/download/archive/IDS_excel_2018_10.zip",
+        "sha256": "3bf8f5fec6626a97946bae9e4986fa172cea90619b5d2b5fc63babe474ec40ee"
+      }
+    ]
+  },
+  {
+    "id": 503,
+    "adapter": "ids",
+    "label": "IDS-2019-12",
+    "period": "2019-12",
+    "files": [
+      {
+        "name": "id19.zip",
+        "url": "https://databank.worldbank.org/data/download/archive/IDS_excel_2019_12.zip",
+        "sha256": "8495a55b81ae7fd548a921d1e4352d02b1991c692546d3326775a474e29e13dc"
+      }
+    ]
+  },
+  {
+    "id": 504,
+    "adapter": "ids",
+    "label": "IDS-2021-01",
+    "period": "2021-01",
+    "files": [
+      {
+        "name": "id21jan.zip",
+        "url": "https://databank.worldbank.org/data/download/archive/IDS_excel_2021_01.zip",
+        "sha256": "74824b23c06a6533b5e50c2c9c342b43187afa8fcf8a4258d4a4c28b7ee00430"
+      }
+    ]
+  },
+  {
+    "id": 505,
+    "adapter": "ids",
+    "label": "IDS-2021-10",
+    "period": "2021-10",
+    "files": [
+      {
+        "name": "id21.zip",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-Excel-2021-10.zip",
+        "sha256": "0a4ef15b3e3b10e4f6d782551e4027fdc715f5c0b9b3ca5e096843a35fbc41f7"
+      }
+    ]
+  },
+  {
+    "id": 506,
+    "adapter": "ids",
+    "label": "IDS-2022-12",
+    "period": "2022-12",
+    "files": [
+      {
+        "name": "id22.zip",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-Excel-2022-12.zip",
+        "sha256": "b1cee564c0a247fc0431b8ee692cd5a2aaf05bcd9eebc2654c5f41f87c5ad639"
+      }
+    ]
+  },
+  {
+    "id": 507,
+    "adapter": "ids",
+    "label": "IDS-2023-12",
+    "period": "2023-12",
+    "files": [
+      {
+        "name": "id23.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-ALLCountries.xlsx",
+        "sha256": "5a0c2a36d071023b85aa1f6ea71640384d97d32264b928fcdb4e2e0ba3d4d34c"
+      }
+    ]
+  },
+  {
+    "id": 508,
+    "adapter": "ids",
+    "label": "IDS-2024-02",
+    "period": "2024-02",
+    "files": [
+      {
+        "name": "id24feb.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/Feb2024update.xlsx",
+        "sha256": "aabbfe5ba54c5251c3386a87e2ebb4eaefabb15eabbcdcc06779c0a8178c1346"
+      }
+    ]
+  },
+  {
+    "id": 509,
+    "adapter": "ids",
+    "label": "IDS-2024-12",
+    "period": "2024-12",
+    "files": [
+      {
+        "name": "id24.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS2024-December2024.xlsx",
+        "sha256": "c44457fe5c8baf2ca0993813695021fd0aa6a1667b9ff99b89fcc3a686d62462"
+      }
+    ]
+  },
+  {
+    "id": 510,
+    "adapter": "ids",
+    "label": "IDS-2025-02",
+    "period": "2025-02",
+    "files": [
+      {
+        "name": "id25feb.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-Feb2025update.xlsx",
+        "sha256": "6598d5b11727b9fdcee455f5e6987031519e0092efe4aed2068aaa12fbe4ee70"
+      }
+    ]
+  },
+  {
+    "id": 511,
+    "adapter": "ids",
+    "label": "IDS-2025-12",
+    "period": "2025-12",
+    "files": [
+      {
+        "name": "id25.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-Dec2025update.xlsx",
+        "sha256": "64ba5617604ab6b3aba9812a618d7a874b2d16ae8394c7130c199e0a727315c1"
+      }
+    ]
+  },
+  {
+    "id": 512,
+    "adapter": "ids",
+    "label": "IDS-2026-11",
+    "period": "2026-11",
+    "files": [
+      {
+        "name": "id26.xlsx",
+        "url": "https://thedocs.worldbank.org/en/doc/6e72b0ded996306fa01f5db7a0c38b19-0050052021/related/IDS-Nov2026update.xlsx",
+        "sha256": "eedd8a7d753ffb6271e849d71c76d84018f3d4d06deba14f5396c6a9d597aa4a"
+      }
+    ]
+  },
+  {
+    "id": 521,
+    "adapter": "pwt",
+    "label": "PWT-7.1",
+    "period": "2012",
+    "files": [
+      {
+        "name": "pwt71.zip",
+        "url": "https://www.rug.nl/ggdc/docs/pwt71_11302012version.zip",
+        "sha256": "da925bb2346b53e8d1fde48da0e894c4489fdcb739fe2ee06260ccdd6f569a25"
+      }
+    ]
+  },
+  {
+    "id": 522,
+    "adapter": "pwt",
+    "label": "PWT-8.0",
+    "period": "2013",
+    "files": [
+      {
+        "name": "pwt80.xlsx",
+        "url": "https://www.rug.nl/ggdc/docs/pwt80.xlsx",
+        "sha256": "3e5b34dc921df73e0f9d3478186a7f052de1f9f71323126a83804fb5ea8f55ef"
+      }
+    ]
+  },
+  {
+    "id": 523,
+    "adapter": "pwt",
+    "label": "PWT-8.1",
+    "period": "2015",
+    "files": [
+      {
+        "name": "pwt81.xlsx",
+        "url": "https://www.rug.nl/ggdc/docs/pwt81.xlsx",
+        "sha256": "71c668f02e17623df1905a29c9f2a47aed49f2b2e9557594f2d0004c61e1a606"
+      }
+    ]
+  },
+  {
+    "id": 524,
+    "adapter": "pwt",
+    "label": "PWT-9.0",
+    "period": "2016",
+    "files": [
+      {
+        "name": "pwt90.xlsx",
+        "url": "https://www.rug.nl/ggdc/docs/pwt90.xlsx",
+        "sha256": "ea73251bfd23ea9120b64c6f363a01ae780abfc2d9ba057340da054ac55305ad"
+      }
+    ]
+  },
+  {
+    "id": 525,
+    "adapter": "pwt",
+    "label": "PWT-9.1",
+    "period": "2019",
+    "files": [
+      {
+        "name": "pwt91.xlsx",
+        "url": "https://www.rug.nl/ggdc/docs/pwt91.xlsx",
+        "sha256": "52ef6c6e1e7d5f7f32152b6f56fb2c2089b22598b3c254f0eb8e2752a44273e0"
+      }
+    ]
+  },
+  {
+    "id": 526,
+    "adapter": "pwt",
+    "label": "PWT-10.0",
+    "period": "2021",
+    "files": [
+      {
+        "name": "pwt100.xlsx",
+        "url": "https://www.rug.nl/ggdc/docs/pwt100.xlsx",
+        "sha256": "1a13ca27ada7bcab29c15430b3fe7f4d6c3cf0d2ee3eef3aed31d0fc0a2085d3"
+      }
+    ]
+  },
+  {
+    "id": 527,
+    "adapter": "pwt",
+    "label": "PWT-10.01",
+    "period": "2023",
+    "files": [
+      {
+        "name": "pwt1001.xlsx",
+        "url": "https://dataverse.nl/api/access/datafile/354095",
+        "sha256": "bf2b66c5fd8b465870eeab8bbfa3a57e73253a3236a933286259efbbb5fb67a2"
+      }
+    ]
+  },
+  {
+    "id": 528,
+    "adapter": "pwt",
+    "label": "PWT-11.0",
+    "period": "2025",
+    "files": [
+      {
+        "name": "pwt110.xlsx",
+        "url": "https://dataverse.nl/api/access/datafile/554105",
+        "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3"
+      }
+    ]
+  },
+  {
+    "id": 541,
+    "adapter": "wpp",
+    "label": "WPP-2015",
+    "period": "2015",
+    "files": [
+      {
+        "name": "2015M.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2015/master/data/popM.txt",
+        "sha256": "5175c6689ad65f0365faacaeb7ad63b4fe799f00007f38f414dc82576faa4291"
+      },
+      {
+        "name": "2015F.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2015/master/data/popF.txt",
+        "sha256": "2406f5816458f5b0345f38a17cfbc70b00fdb08b7bd764e11377fd4ba8dcbb6b"
+      }
+    ]
+  },
+  {
+    "id": 542,
+    "adapter": "wpp",
+    "label": "WPP-2017",
+    "period": "2017",
+    "files": [
+      {
+        "name": "2017M.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2017/master/data/popM.txt",
+        "sha256": "91735fbcf6502fa79a1e3f9101709959c8319fafb41f37227b6c182d6d364db0"
+      },
+      {
+        "name": "2017F.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2017/master/data/popF.txt",
+        "sha256": "45b308a9cbb7b0a38a30053b974966a02262c0db01b9c7896006b5af2330e0e1"
+      }
+    ]
+  },
+  {
+    "id": 543,
+    "adapter": "wpp",
+    "label": "WPP-2019",
+    "period": "2019",
+    "files": [
+      {
+        "name": "2019M.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2019/master/data/popM.txt",
+        "sha256": "b2e643e8929424309176c5a21b0d18eeba2ade375d2b2270fefb3e233176e8e0"
+      },
+      {
+        "name": "2019F.txt",
+        "url": "https://raw.githubusercontent.com/cran/wpp2019/master/data/popF.txt",
+        "sha256": "5ddbfbd2bb9fd0d314ccf54ad1d9ecbd2a676c2f3bd5258ff902da4938a1cf89"
+      }
+    ]
+  },
+  {
+    "id": 544,
+    "adapter": "wpp",
+    "label": "WPP-2022",
+    "period": "2022",
+    "files": [
+      {
+        "name": "2022age.rda",
+        "url": "https://raw.githubusercontent.com/PPgp/wpp2022/main/data/popAge1dt.rda",
+        "sha256": "9bdd722e03ef240ff7c21fa4bb2bb9b5d8c039e84a026fae7ced4f27c339418b"
+      }
+    ]
+  },
+  {
+    "id": 545,
+    "adapter": "wpp",
+    "label": "WPP-2024",
+    "period": "2024",
+    "files": [
+      {
+        "name": "2024age.rda",
+        "url": "https://raw.githubusercontent.com/PPgp/wpp2024/main/data/popAge1dt.rda",
+        "sha256": "232b0a9c2a5a5b524e95dd11353ad27fbfa82560a831b34525a59bf05523a2a8"
+      }
+    ]
+  },
+  {
+    "id": 551,
+    "adapter": "vdem",
+    "label": "V-Dem-10",
+    "period": "2020",
+    "files": [
+      {
+        "name": "v10.zip",
+        "url": "https://v-dem.net/media/datasets/Country_Year_V-Dem_Core_CSV_v10.zip",
+        "sha256": "629fc95ca6db20cc57149e2d8bf50faa97bb7c0b1616a43cedac5c95328db024"
+      }
+    ]
+  },
+  {
+    "id": 552,
+    "adapter": "vdem",
+    "label": "V-Dem-11.1",
+    "period": "2021",
+    "files": [
+      {
+        "name": "v11.1.zip",
+        "url": "https://v-dem.net/media/datasets/Country_Year_V-Dem_Core_CSV_v11.1.zip",
+        "sha256": "4a7f719eac56d535c7cbc71f9e502eda0e3caaf08eabcc93e248f0f78d354bd3"
+      }
+    ]
+  },
+  {
+    "id": 553,
+    "adapter": "vdem",
+    "label": "V-Dem-12",
+    "period": "2022",
+    "files": [
+      {
+        "name": "v12.zip",
+        "url": "https://v-dem.net/media/datasets/Country_Year_V-Dem_Core_CSV_v12.zip",
+        "sha256": "331a1a91494ee4a58e2da49ed0c08aae5cc15dd107ffb2477b0d1307fa405c3c"
+      }
+    ]
+  },
+  {
+    "id": 554,
+    "adapter": "vdem",
+    "label": "V-Dem-13",
+    "period": "2023",
+    "files": [
+      {
+        "name": "V13.rda",
+        "url": "https://raw.githubusercontent.com/vdeminstitute/vdemdata/6322af7aca5d364ac12ec3bfaeff9bc83163ebf1/data/vdem.RData",
+        "sha256": "1e8749eed57bf4ce34356123dcc074c1e5be27887abf1803ff605bbe187e68a8"
+      }
+    ]
+  },
+  {
+    "id": 555,
+    "adapter": "vdem",
+    "label": "V-Dem-14",
+    "period": "2024",
+    "files": [
+      {
+        "name": "V14.rda",
+        "url": "https://raw.githubusercontent.com/vdeminstitute/vdemdata/6b15f0c78861f9c7f7507bfa407553657c364d27/data/vdem.RData",
+        "sha256": "946a92b4002112e26e6ab0429d3b2476843c86f3666bc3b05ab9ec756fd1720a"
+      }
+    ]
+  },
+  {
+    "id": 556,
+    "adapter": "vdem",
+    "label": "V-Dem-15",
+    "period": "2025",
+    "files": [
+      {
+        "name": "V15.rda",
+        "url": "https://raw.githubusercontent.com/vdeminstitute/vdemdata/c7836967c508fd463ad4ef866529933938e30cb0/data/vdem.RData",
+        "sha256": "4b715190a1e351a81daf11cbe6f9f77e67d8914f0ed612b93e2d8fba5523e540"
+      }
+    ]
+  },
+  {
+    "id": 557,
+    "adapter": "vdem",
+    "label": "V-Dem-16",
+    "period": "2026",
+    "files": [
+      {
+        "name": "V16.rda",
+        "url": "https://raw.githubusercontent.com/vdeminstitute/vdemdata/f4dd26922e658442524dfd954bf14f7ebe622d5d/data/vdem.RData",
+        "sha256": "39b412d39a061c18f20c98e4ad4d6355b05a0441df31be4ee9aec420dc3d95ea"
+      }
+    ]
+  },
+  {
+    "id": 571,
+    "adapter": "swiid",
+    "label": "SWIID-8.0",
+    "period": "2019-03-04",
+    "files": [
+      {
+        "name": "swiid8_0.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/3376371",
+        "sha256": "8ada994cc19d866fd9781affe20b2186e2fbeba6e0882b97eca5fb8a145524e0"
+      }
+    ]
+  },
+  {
+    "id": 572,
+    "adapter": "swiid",
+    "label": "SWIID-8.1",
+    "period": "2019-05-22",
+    "files": [
+      {
+        "name": "swiid8_1.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/3431947",
+        "sha256": "fe7871ccfdfbbd9afe3dc32ce29d50fa73bd92454de11af43a1dbf4d76041124"
+      }
+    ]
+  },
+  {
+    "id": 573,
+    "adapter": "swiid",
+    "label": "SWIID-8.2",
+    "period": "2019-11-11",
+    "files": [
+      {
+        "name": "swiid8_2.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/3623883",
+        "sha256": "bd37150cf88b7e1b1366d3ab7441b15f9a48e3b8538a2c77112a5a5951e67c87"
+      }
+    ]
+  },
+  {
+    "id": 574,
+    "adapter": "swiid",
+    "label": "SWIID-8.3",
+    "period": "2020-05-28",
+    "files": [
+      {
+        "name": "swiid8_3.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/3835283",
+        "sha256": "eff7e193d6440d8cc90ddf14238783bab0e6cb0e3dee4655f4c7708def29b3f0"
+      }
+    ]
+  },
+  {
+    "id": 575,
+    "adapter": "swiid",
+    "label": "SWIID-9.0",
+    "period": "2020-10-21",
+    "files": [
+      {
+        "name": "swiid9_0.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4149926",
+        "sha256": "71976c8c73cbdaadb802af613fe2a31f65399922f39fca6c717c41980728fa4f"
+      }
+    ]
+  },
+  {
+    "id": 576,
+    "adapter": "swiid",
+    "label": "SWIID-9.1",
+    "period": "2021-05-20",
+    "files": [
+      {
+        "name": "swiid9_1.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4724739",
+        "sha256": "d6234450c929de25bf4d201f9d8dc14dfffc91f7f9f2de68b801664616398c3c"
+      }
+    ]
+  },
+  {
+    "id": 577,
+    "adapter": "swiid",
+    "label": "SWIID-9.2",
+    "period": "2021-12-23",
+    "files": [
+      {
+        "name": "swiid9_2.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/5678385",
+        "sha256": "fdca1a1219981222b6cff8d79833885b2f7ff6a59e1913e0c75fa8d1bd0b1206"
+      }
+    ]
+  },
+  {
+    "id": 578,
+    "adapter": "swiid",
+    "label": "SWIID-9.3",
+    "period": "2022-06-23",
+    "files": [
+      {
+        "name": "swiid9_3.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/6352153",
+        "sha256": "5e04bbe227875765431607033ece370bfe1063fa6e4cc4dbc094486d2b6758e1"
+      }
+    ]
+  },
+  {
+    "id": 579,
+    "adapter": "swiid",
+    "label": "SWIID-9.4",
+    "period": "2022-11-20",
+    "files": [
+      {
+        "name": "swiid9_4.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/6716676",
+        "sha256": "44be730d8ced67e100fa2b60d88bc0bc68e78c2d4002cc1465b05fa54d2c8330"
+      }
+    ]
+  },
+  {
+    "id": 580,
+    "adapter": "swiid",
+    "label": "SWIID-9.5",
+    "period": "2023-06-27",
+    "files": [
+      {
+        "name": "swiid9_5.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/7220749",
+        "sha256": "6a070ade310e01c5c15373e2eb1c771eb1c4ac52a9987cd2e95f3fb87cdbfeb0"
+      }
+    ]
+  },
+  {
+    "id": 581,
+    "adapter": "swiid",
+    "label": "SWIID-9.6",
+    "period": "2023-12-20",
+    "files": [
+      {
+        "name": "swiid9_6.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/7878619",
+        "sha256": "ead28f97c6228090da3b959441adef2ab19a8ccbe09ce1435f2934158067f1b2"
+      }
+    ]
+  },
+  {
+    "id": 582,
+    "adapter": "swiid",
+    "label": "SWIID-9.7",
+    "period": "2024-09-14",
+    "files": [
+      {
+        "name": "swiid9_7.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/10530186",
+        "sha256": "e5884b4239b00a1d9b7baf9be50fc150254c7dc726c9a6a5ea553844318670dc"
+      }
+    ]
+  },
+  {
+    "id": 583,
+    "adapter": "swiid",
+    "label": "SWIID-9.8",
+    "period": "2024-12-26",
+    "files": [
+      {
+        "name": "swiid9_8.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/10797566",
+        "sha256": "6857ab430a123a9f5146e63f666468596b0ab5fdd0123bd7cffae4e93d62e11d"
+      }
+    ]
+  },
+  {
+    "id": 584,
+    "adapter": "swiid",
+    "label": "SWIID-9.9",
+    "period": "2025-06-22",
+    "files": [
+      {
+        "name": "swiid9_9.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/11667866",
+        "sha256": "dc0bcc1af3ea97a37e3a34a7a25dd7f815fa5369a55a4b1ab9d1253d7213abed"
+      }
+    ]
+  },
+  {
+    "id": 585,
+    "adapter": "swiid",
+    "label": "SWIID-9.91",
+    "period": "2025-12-30",
+    "files": [
+      {
+        "name": "swiid9_91.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13295196",
+        "sha256": "943001bea8b0ffc93b1c182b01d7eba4bd68048e3572d4a96c86512dbde3bc50"
+      }
+    ]
+  },
+  {
+    "id": 586,
+    "adapter": "swiid",
+    "label": "SWIID-9.92",
+    "period": "2026-04-08",
+    "files": [
+      {
+        "name": "swiid9_92.zip",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13657070",
+        "sha256": "d36c541307a4e3d16f79f878ae9c23f88effb6650ebc634be829870f383dbbf0"
+      }
+    ]
+  }
+]

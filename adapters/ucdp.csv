@@ -1,0 +1,200 @@
+id,source_name,iso,from_year
+100,Colombia,COL,1989
+101,Venezuela,VEN,1989
+110,Guyana,GUY,1989
+115,Suriname,SUR,1989
+130,Ecuador,ECU,1989
+135,Peru,PER,1989
+140,Brazil,BRA,1989
+145,Bolivia,BOL,1989
+150,Paraguay,PRY,1989
+155,Chile,CHL,1989
+160,Argentina,ARG,1989
+165,Uruguay,URY,1989
+2,United States of America,USA,1989
+20,Canada,CAN,1989
+200,United Kingdom,GBR,1989
+205,Ireland,IRL,1989
+210,Netherlands,NLD,1989
+211,Belgium,BEL,1989
+212,Luxembourg,LUX,1989
+220,France,FRA,1989
+221,Monaco,MCO,1989
+223,Liechtenstein,LIE,1989
+225,Switzerland,CHE,1989
+230,Spain,ESP,1989
+232,Andorra,AND,1989
+235,Portugal,PRT,1989
+260,Germany,DEU,1991
+265,German Democratic Republic,,1989
+290,Poland,POL,1989
+305,Austria,AUT,1989
+31,Bahamas,BHS,1989
+310,Hungary,HUN,1989
+315,Czechoslovakia,,1989
+316,Czech Republic,CZE,1989
+317,Slovakia,SVK,1989
+325,Italy,ITA,1989
+327,Vatican City State,VAT,1989
+331,San Marino,SMR,1989
+338,Malta,MLT,1989
+339,Albania,ALB,1989
+341,Montenegro,MNE,1989
+343,North Macedonia,MKD,1989
+344,Croatia,HRV,1989
+345,Serbia (Yugoslavia),SRB,2007
+346,Bosnia-Herzegovina,BIH,1989
+347,Kosovo,,1989
+349,Slovenia,SVN,1989
+350,Greece,GRC,1989
+352,Cyprus,CYP,1989
+355,Bulgaria,BGR,1989
+359,Moldova,MDA,1989
+360,Romania,ROU,1989
+365,Russia (Soviet Union),RUS,1992
+366,Estonia,EST,1989
+367,Latvia,LVA,1989
+368,Lithuania,LTU,1989
+369,Ukraine,UKR,1989
+370,Belarus,BLR,1989
+371,Armenia,ARM,1989
+372,Georgia,GEO,1989
+373,Azerbaijan,AZE,1989
+375,Finland,FIN,1989
+380,Sweden,SWE,1989
+385,Norway,NOR,1989
+390,Denmark,DNK,1989
+395,Iceland,ISL,1989
+40,Cuba,CUB,1989
+402,Cape Verde,CPV,1989
+403,Sao Tome and Principe,STP,1989
+404,Guinea-Bissau,GNB,1989
+41,Haiti,HTI,1989
+411,Equatorial Guinea,GNQ,1989
+42,Dominican Republic,DOM,1989
+420,Gambia,GMB,1989
+432,Mali,MLI,1989
+433,Senegal,SEN,1989
+434,Benin,BEN,1989
+435,Mauritania,MRT,1989
+436,Niger,NER,1989
+437,Ivory Coast,CIV,1989
+438,Guinea,GIN,1989
+439,Burkina Faso,BFA,1989
+450,Liberia,LBR,1989
+451,Sierra Leone,SLE,1989
+452,Ghana,GHA,1989
+461,Togo,TGO,1989
+471,Cameroon,CMR,1989
+475,Nigeria,NGA,1989
+481,Gabon,GAB,1989
+482,Central African Republic,CAF,1989
+483,Chad,TCD,1989
+484,Congo,COG,1989
+490,DR Congo (Zaire),COD,1989
+500,Uganda,UGA,1989
+501,Kenya,KEN,1989
+51,Jamaica,JAM,1989
+510,Tanzania,TZA,1989
+516,Burundi,BDI,1989
+517,Rwanda,RWA,1989
+52,Trinidad and Tobago,TTO,1989
+520,Somalia,SOM,1989
+522,Djibouti,DJI,1989
+53,Barbados,BRB,1989
+530,Ethiopia,ETH,1994
+531,Eritrea,ERI,1989
+54,Dominica,DMA,1989
+540,Angola,AGO,1989
+541,Mozambique,MOZ,1989
+55,Grenada,GRD,1989
+551,Zambia,ZMB,1989
+552,Zimbabwe (Rhodesia),ZWE,1989
+553,Malawi,MWI,1989
+56,Saint Lucia,LCA,1989
+560,South Africa,ZAF,1989
+565,Namibia,NAM,1989
+57,Saint Vincent and the Grenadines,VCT,1989
+570,Lesotho,LSO,1989
+571,Botswana,BWA,1989
+572,Kingdom of eSwatini (Swaziland),SWZ,1989
+58,Antigua & Barbuda,ATG,1989
+580,Madagascar (Malagasy),MDG,1989
+581,Comoros,COM,1989
+590,Mauritius,MUS,1989
+591,Seychelles,SYC,1989
+60,Saint Kitts and Nevis,KNA,1989
+600,Morocco,MAR,1989
+615,Algeria,DZA,1989
+616,Tunisia,TUN,1989
+620,Libya,LBY,1989
+625,Sudan,SDN,2012
+626,South Sudan,SSD,1989
+630,Iran,IRN,1989
+640,Turkey,TUR,1989
+645,Iraq,IRQ,1989
+651,Egypt,EGY,1989
+652,Syria,SYR,1989
+660,Lebanon,LBN,1989
+663,Jordan,JOR,1989
+666,Israel,ISR,1989
+670,Saudi Arabia,SAU,1989
+678,Yemen (North Yemen),YEM,1991
+680,Yemen (South Yemen),,1989
+690,Kuwait,KWT,1989
+692,Bahrain,BHR,1989
+694,Qatar,QAT,1989
+696,United Arab Emirates,ARE,1989
+698,Oman,OMN,1989
+70,Mexico,MEX,1989
+700,Afghanistan,AFG,1989
+701,Turkmenistan,TKM,1989
+702,Tajikistan,TJK,1989
+703,Kyrgyzstan,KGZ,1989
+704,Uzbekistan,UZB,1989
+705,Kazakhstan,KAZ,1989
+710,China,CHN,1989
+712,Mongolia,MNG,1989
+713,Taiwan,,1989
+731,North Korea,PRK,1989
+732,South Korea,KOR,1989
+740,Japan,JPN,1989
+750,India,IND,1989
+760,Bhutan,BTN,1989
+770,Pakistan,PAK,1989
+771,Bangladesh,BGD,1989
+775,Myanmar (Burma),MMR,1989
+780,Sri Lanka,LKA,1989
+781,Maldives,MDV,1989
+790,Nepal,NPL,1989
+80,Belize,BLZ,1989
+800,Thailand,THA,1989
+811,Cambodia (Kampuchea),KHM,1989
+812,Laos,LAO,1989
+816,Vietnam (North Vietnam),VNM,1989
+820,Malaysia,MYS,1989
+830,Singapore,SGP,1989
+835,Brunei,BRN,1989
+840,Philippines,PHL,1989
+850,Indonesia,IDN,2003
+860,East Timor,TLS,1989
+90,Guatemala,GTM,1989
+900,Australia,AUS,1989
+91,Honduras,HND,1989
+910,Papua New Guinea,PNG,1989
+92,El Salvador,SLV,1989
+920,New Zealand,NZL,1989
+93,Nicaragua,NIC,1989
+935,Vanuatu,VUT,1989
+94,Costa Rica,CRI,1989
+940,Solomon Islands,SLB,1989
+95,Panama,PAN,1989
+950,Fiji,FJI,1989
+970,Kiribati,KIR,1989
+971,Nauru,NRU,1989
+972,Tonga,TON,1989
+973,Tuvalu,TUV,1989
+983,Marshall Islands,MHL,1989
+986,Palau,PLW,1989
+987,Federated States of Micronesia,FSM,1989
+990,Samoa (Western Samoa),WSM,1989

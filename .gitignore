@@ -1,0 +1,12 @@
+/target/
+/raw/
+/output/
+*.sqlite
+*.partial
+*.parquet
+*.zip
+*.exe
+*.pyc
+__pycache__/
+.venv/
+.ruff_cache/

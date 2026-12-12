@@ -1,0 +1,760 @@
+{
+  "files": {
+    "icp71.json": {
+      "sha256": "cafa13b0d4f1325de50540047878aa764fc61e1ad7c54ae7f79b4831db1790ff",
+      "url": "https://api.worldbank.org/v2/sources/71/country/all/series/100000/time/all/data?format=json&per_page=35000"
+    },
+    "icp62.json": {
+      "sha256": "0d35fe74235bb02cfeb789704db84c34b6bd99675c3fc65ba5352e134d9bee00",
+      "url": "https://api.worldbank.org/v2/sources/62/country/all/series/100000/time/all/data?format=json&per_page=35000"
+    },
+    "icp78.json": {
+      "sha256": "da0c5979e11ccff699f4c1c93b6c65055d84f8688ed697d515a92f1103ba1625",
+      "url": "https://api.worldbank.org/v2/sources/78/country/all/series/1000000/time/all/data?format=json&per_page=35000"
+    },
+    "icp90.json": {
+      "sha256": "92d3ae09c1ee1a18de9d0d5ea58fdd29eee81588903b4c4521db3e9fdc4dfbfa",
+      "url": "https://api.worldbank.org/v2/sources/90/country/all/series/1000000/time/all/data?format=json&per_page=35000"
+    },
+    "icp71_9020000.json": {
+      "sha256": "9c7706092c6917c68432791a3f3f43bdcfa91b1d0ad5b56bdc83adae6dcef137",
+      "url": "https://api.worldbank.org/v2/sources/71/country/all/series/9020000/time/all/data?format=json&per_page=35000"
+    },
+    "icp62_9020000.json": {
+      "sha256": "d8c8459d9fe6c4e1bb3f5b8600dbfd9afc58ba0ce8169aa2ece92b88cbe7cd9b",
+      "url": "https://api.worldbank.org/v2/sources/62/country/all/series/9020000/time/all/data?format=json&per_page=35000"
+    },
+    "icp78_9020000.json": {
+      "sha256": "b18a330b8090f9d658a3c4e329ef731a531c2bcb7b91bce56422e24ae5bfd333",
+      "url": "https://api.worldbank.org/v2/sources/78/country/all/series/9020000/time/all/data?format=json&per_page=35000"
+    },
+    "icp90_9020000.json": {
+      "sha256": "7b6db5c0a292e5b461320b38b16061cbe610408ec8b1dff12cb5950d66bbf6ee",
+      "url": "https://api.worldbank.org/v2/sources/90/country/all/series/9020000/time/all/data?format=json&per_page=35000"
+    },
+    "icp71_9080000.json": {
+      "sha256": "c8449a129e768dfa2f2338a701a13b1b3c0af6de6bc33b1253ae33d0563c9f52",
+      "url": "https://api.worldbank.org/v2/sources/71/country/all/series/9080000/time/all/data?format=json&per_page=35000"
+    },
+    "icp62_9080000.json": {
+      "sha256": "dbf57dc8b7ac29b5a04d1470d431e1dd4ece1d95be968566ce0f240a73aafb8b",
+      "url": "https://api.worldbank.org/v2/sources/62/country/all/series/9080000/time/all/data?format=json&per_page=35000"
+    },
+    "icp78_9080000.json": {
+      "sha256": "d7e71c8a772944fdf470c9faf4e612a20916e26d4fe0dc74bdddbaf34671e38a",
+      "url": "https://api.worldbank.org/v2/sources/78/country/all/series/9080000/time/all/data?format=json&per_page=35000"
+    },
+    "icp90_9080000.json": {
+      "sha256": "d2882eaeffad7830fcafdc9c62982b6119bb84abea673b8beea4e80ef2a7ea43",
+      "url": "https://api.worldbank.org/v2/sources/90/country/all/series/9080000/time/all/data?format=json&per_page=35000"
+    },
+    "icp71_9120000.json": {
+      "sha256": "b7c2a7125e813b5c92e577745cd379e93b4775fe52f7a7367c6160537454fd7c",
+      "url": "https://api.worldbank.org/v2/sources/71/country/all/series/9120000/time/all/data?format=json&per_page=35000"
+    },
+    "icp62_9120000.json": {
+      "sha256": "69013e054ccd7395a2199c10fcf7aa737366be06669d260edecaa6e0e9b4677c",
+      "url": "https://api.worldbank.org/v2/sources/62/country/all/series/9120000/time/all/data?format=json&per_page=35000"
+    },
+    "icp78_9120000.json": {
+      "sha256": "b294ee3fa812353b9674a1fa3f403a8fb4305b8e12daad213fc3cae8263191d5",
+      "url": "https://api.worldbank.org/v2/sources/78/country/all/series/9120000/time/all/data?format=json&per_page=35000"
+    },
+    "icp90_9120000.json": {
+      "sha256": "3bceca37f999268f2d67934d7939bdb29a8580c9a976aa879dd957f178f56f49",
+      "url": "https://api.worldbank.org/v2/sources/90/country/all/series/9120000/time/all/data?format=json&per_page=35000"
+    },
+    "eo114.csv": {
+      "sha256": "a8d0827dea8fa9839b9f493365c527af79146d634396a49ffa7fe30256b4eee6",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_114@DF_EO_114,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd114.csv": {
+      "sha256": "7d811199470ba7ed8ad5bd510e497a5746a550086341beedb67a681ace6565b1",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_114@DF_EO_114,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "eo115.csv": {
+      "sha256": "9c82935584765a3fec9b12507d3e2ea850e83748f4cb94b4a261370bb7990fbc",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_115@DF_EO_115,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd115.csv": {
+      "sha256": "d6f8972954bb02068c672d517235e970b547169a341190968694711352bccddb",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_115@DF_EO_115,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "eo116.csv": {
+      "sha256": "f14e6722d54595160f73ed1c5137d341c3d71a7d8b92540a43883d17ced579e7",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_116@DF_EO_116,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd116.csv": {
+      "sha256": "fe02ad6d264a0333c9cf980701c642354ac40a9ef982a5304cc20e78d6426f60",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_116@DF_EO_116,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "eo117.csv": {
+      "sha256": "9d683d1174b113e854c26874d5eaeed1251d9321eefec2fa00878a6490d25e08",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_117@DF_EO_117,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd117.csv": {
+      "sha256": "d8ec4be20d9dc31d72dc11f9f636c79ecdecdee70ea9c28387369ba5e168e646",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_117@DF_EO_117,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "eo118.csv": {
+      "sha256": "0b8a4728fa0ca71d916907134a605c2375945df73e6a8b060f0a6d393c8ba249",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_118@DF_EO_118,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd118.csv": {
+      "sha256": "e866b6968808cafa47afdecd35616df6e35d738ca04db6af8b35915cab912bba",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_118@DF_EO_118,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "eo119.csv": {
+      "sha256": "4e47a4ea6edefbdf61479c71f5c5d717f103af1e8c579913bb8c5348ccbd0aec",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_119@DF_EO_119,/.GDPV_ANNPCT.A?format=csvfile"
+    },
+    "oecd119.csv": {
+      "sha256": "04e9f9a3ac38d514a7873baa29d39184e1a70f9a8ee4df6fb455168ebc34a2c0",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO_119@DF_EO_119,/.GDPV_ANNPCT+CPV_ANNPCT+ITV_ANNPCT+XGSV_ANNPCT+MGSV_ANNPCT+UNR+PGDP_ANNPCT+CBGDPR+GGFLQ.A?format=csvfile"
+    },
+    "GEP-GDP-growth-2010-2014.zip": {
+      "sha256": "75329a65a4da4c5abf2f42b5abd658a7172546d362a9778b190a9d21ad267a36",
+      "url": "https://thedocs.worldbank.org/en/doc/2d83dc6f2b64291e7c6943d1b6a2eea9-0350012021/related/GEP-GDP-growth-2010-2014.zip"
+    },
+    "GEP-GDP-growth-2015-2019.zip": {
+      "sha256": "b90df62094dc4dd27ce138eb65eeb6fdfc02bcd171be130636f9ea2856a00458",
+      "url": "https://thedocs.worldbank.org/en/doc/2d83dc6f2b64291e7c6943d1b6a2eea9-0350012021/related/GEP-GDP-growth-2015-2019.zip"
+    },
+    "GEP-GDP-growth-2020-2024.zip": {
+      "sha256": "5d94907e960cbebcf456fef82444ef70c761dd7e69ab03fb9b01661f25f54129",
+      "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/related/GEP-GDP-growth-2020-2024.zip"
+    },
+    "GEP-January-2025-gdp-growth.pdf": {
+      "sha256": "d7cb8cd0d60c3d2d710fd3649bca1442a73e24342fdbb30fbf130a9bad06cffb",
+      "url": "https://thedocs.worldbank.org/en/doc/c50bc3c87bc2666b9e5fa6699b0b2849-0050012025/related/GEP-January-2025-gdp-growth.pdf"
+    },
+    "GEP-June-2025-gdp-growth.pdf": {
+      "sha256": "c87ade880d39583f73ec4b4b89959513c86ec72e7692b38399e1c3f04a42ad1b",
+      "url": "https://thedocs.worldbank.org/en/doc/8bf0b62ec6bcb886d97295ad930059e9-0050012025/related/GEP-June-2025-gdp-growth.pdf"
+    },
+    "GEP-Jan-2026-gdp-growth.pdf": {
+      "sha256": "b030415c3f8ddf5d00ad5e80e2a68983b1429268b3be386525a71aa9ed52c37f",
+      "url": "https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-gdp-growth.pdf"
+    },
+    "GEP-Jun-2026-gdp-growth.pdf": {
+      "sha256": "c6a0ac02d44ef2c9e6f4a8e0ceb87e38d5df6d54f82b16560037f22451913b11",
+      "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/related/GEP-Jun-2026-gdp-growth.pdf"
+    }
+  },
+  "releases": [
+    {
+      "id": 701,
+      "family": "ICP",
+      "period": "2008",
+      "label": "ICP-2005-GDP",
+      "track": "ICP_GDP",
+      "seq": 1,
+      "file": "icp71.json",
+      "source": "71",
+      "category": "GDP",
+      "code": "100000",
+      "round": 2005
+    },
+    {
+      "id": 702,
+      "family": "ICP",
+      "period": "2014",
+      "label": "ICP-2011-GDP",
+      "track": "ICP_GDP",
+      "seq": 2,
+      "file": "icp62.json",
+      "source": "62",
+      "category": "GDP",
+      "code": "100000",
+      "round": 2011
+    },
+    {
+      "id": 703,
+      "family": "ICP",
+      "period": "2020",
+      "label": "ICP-2017-GDP",
+      "track": "ICP_GDP",
+      "seq": 3,
+      "file": "icp78.json",
+      "source": "78",
+      "category": "GDP",
+      "code": "1000000",
+      "round": 2017
+    },
+    {
+      "id": 704,
+      "family": "ICP",
+      "period": "2024",
+      "label": "ICP-2021-GDP",
+      "track": "ICP_GDP",
+      "seq": 4,
+      "file": "icp90.json",
+      "source": "90",
+      "category": "GDP",
+      "code": "1000000",
+      "round": 2021
+    },
+    {
+      "id": 705,
+      "family": "ICP",
+      "period": "2008",
+      "label": "ICP-2005-AIC",
+      "track": "ICP_AIC",
+      "seq": 1,
+      "file": "icp71_9020000.json",
+      "source": "71",
+      "category": "AIC",
+      "code": "9020000",
+      "round": 2005
+    },
+    {
+      "id": 706,
+      "family": "ICP",
+      "period": "2014",
+      "label": "ICP-2011-AIC",
+      "track": "ICP_AIC",
+      "seq": 2,
+      "file": "icp62_9020000.json",
+      "source": "62",
+      "category": "AIC",
+      "code": "9020000",
+      "round": 2011
+    },
+    {
+      "id": 707,
+      "family": "ICP",
+      "period": "2020",
+      "label": "ICP-2017-AIC",
+      "track": "ICP_AIC",
+      "seq": 3,
+      "file": "icp78_9020000.json",
+      "source": "78",
+      "category": "AIC",
+      "code": "9020000",
+      "round": 2017
+    },
+    {
+      "id": 708,
+      "family": "ICP",
+      "period": "2024",
+      "label": "ICP-2021-AIC",
+      "track": "ICP_AIC",
+      "seq": 4,
+      "file": "icp90_9020000.json",
+      "source": "90",
+      "category": "AIC",
+      "code": "9020000",
+      "round": 2021
+    },
+    {
+      "id": 709,
+      "family": "ICP",
+      "period": "2008",
+      "label": "ICP-2005-HEALTH",
+      "track": "ICP_HEALTH",
+      "seq": 1,
+      "file": "icp71_9080000.json",
+      "source": "71",
+      "category": "HEALTH",
+      "code": "9080000",
+      "round": 2005
+    },
+    {
+      "id": 710,
+      "family": "ICP",
+      "period": "2014",
+      "label": "ICP-2011-HEALTH",
+      "track": "ICP_HEALTH",
+      "seq": 2,
+      "file": "icp62_9080000.json",
+      "source": "62",
+      "category": "HEALTH",
+      "code": "9080000",
+      "round": 2011
+    },
+    {
+      "id": 711,
+      "family": "ICP",
+      "period": "2020",
+      "label": "ICP-2017-HEALTH",
+      "track": "ICP_HEALTH",
+      "seq": 3,
+      "file": "icp78_9080000.json",
+      "source": "78",
+      "category": "HEALTH",
+      "code": "9080000",
+      "round": 2017
+    },
+    {
+      "id": 712,
+      "family": "ICP",
+      "period": "2024",
+      "label": "ICP-2021-HEALTH",
+      "track": "ICP_HEALTH",
+      "seq": 4,
+      "file": "icp90_9080000.json",
+      "source": "90",
+      "category": "HEALTH",
+      "code": "9080000",
+      "round": 2021
+    },
+    {
+      "id": 713,
+      "family": "ICP",
+      "period": "2008",
+      "label": "ICP-2005-EDUCATION",
+      "track": "ICP_EDUCATION",
+      "seq": 1,
+      "file": "icp71_9120000.json",
+      "source": "71",
+      "category": "EDUCATION",
+      "code": "9120000",
+      "round": 2005
+    },
+    {
+      "id": 714,
+      "family": "ICP",
+      "period": "2014",
+      "label": "ICP-2011-EDUCATION",
+      "track": "ICP_EDUCATION",
+      "seq": 2,
+      "file": "icp62_9120000.json",
+      "source": "62",
+      "category": "EDUCATION",
+      "code": "9120000",
+      "round": 2011
+    },
+    {
+      "id": 715,
+      "family": "ICP",
+      "period": "2020",
+      "label": "ICP-2017-EDUCATION",
+      "track": "ICP_EDUCATION",
+      "seq": 3,
+      "file": "icp78_9120000.json",
+      "source": "78",
+      "category": "EDUCATION",
+      "code": "9120000",
+      "round": 2017
+    },
+    {
+      "id": 716,
+      "family": "ICP",
+      "period": "2024",
+      "label": "ICP-2021-EDUCATION",
+      "track": "ICP_EDUCATION",
+      "seq": 4,
+      "file": "icp90_9120000.json",
+      "source": "90",
+      "category": "EDUCATION",
+      "code": "9120000",
+      "round": 2021
+    },
+    {
+      "id": 721,
+      "family": "OECD",
+      "period": "2023-11",
+      "label": "EO-114",
+      "track": "OECD",
+      "seq": 1,
+      "file": "oecd114.csv",
+      "edition": 114,
+      "check": "eo114.csv"
+    },
+    {
+      "id": 722,
+      "family": "OECD",
+      "period": "2024-05",
+      "label": "EO-115",
+      "track": "OECD",
+      "seq": 2,
+      "file": "oecd115.csv",
+      "edition": 115,
+      "check": "eo115.csv"
+    },
+    {
+      "id": 723,
+      "family": "OECD",
+      "period": "2024-12",
+      "label": "EO-116",
+      "track": "OECD",
+      "seq": 3,
+      "file": "oecd116.csv",
+      "edition": 116,
+      "check": "eo116.csv"
+    },
+    {
+      "id": 724,
+      "family": "OECD",
+      "period": "2025-06",
+      "label": "EO-117",
+      "track": "OECD",
+      "seq": 4,
+      "file": "oecd117.csv",
+      "edition": 117,
+      "check": "eo117.csv"
+    },
+    {
+      "id": 725,
+      "family": "OECD",
+      "period": "2025-12",
+      "label": "EO-118",
+      "track": "OECD",
+      "seq": 5,
+      "file": "oecd118.csv",
+      "edition": 118,
+      "check": "eo118.csv"
+    },
+    {
+      "id": 726,
+      "family": "OECD",
+      "period": "2026-06",
+      "label": "EO-119",
+      "track": "OECD",
+      "seq": 6,
+      "file": "oecd119.csv",
+      "edition": 119,
+      "check": "eo119.csv"
+    },
+    {
+      "id": 731,
+      "family": "GEP",
+      "period": "2010-01",
+      "label": "GEP-2010-01",
+      "track": "GEP",
+      "seq": 1,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-January-2010-gdp-growth.pdf"
+    },
+    {
+      "id": 732,
+      "family": "GEP",
+      "period": "2010-06",
+      "label": "GEP-2010-06",
+      "track": "GEP",
+      "seq": 2,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-June-2010-gdp-growth.pdf"
+    },
+    {
+      "id": 733,
+      "family": "GEP",
+      "period": "2011-01",
+      "label": "GEP-2011-01",
+      "track": "GEP",
+      "seq": 3,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-January-2011-gdp-growth.pdf"
+    },
+    {
+      "id": 734,
+      "family": "GEP",
+      "period": "2011-06",
+      "label": "GEP-2011-06",
+      "track": "GEP",
+      "seq": 4,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-June-2011-gdp-growth.pdf"
+    },
+    {
+      "id": 735,
+      "family": "GEP",
+      "period": "2012-01",
+      "label": "GEP-2012-01",
+      "track": "GEP",
+      "seq": 5,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-January-2012-gdp-growth.pdf"
+    },
+    {
+      "id": 736,
+      "family": "GEP",
+      "period": "2012-06",
+      "label": "GEP-2012-06",
+      "track": "GEP",
+      "seq": 6,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-June-2012-gdp-growth.pdf"
+    },
+    {
+      "id": 737,
+      "family": "GEP",
+      "period": "2013-01",
+      "label": "GEP-2013-01",
+      "track": "GEP",
+      "seq": 7,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-January-2013-gdp-growth.pdf"
+    },
+    {
+      "id": 738,
+      "family": "GEP",
+      "period": "2013-06",
+      "label": "GEP-2013-06",
+      "track": "GEP",
+      "seq": 8,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-June-2013-gdp-growth.pdf"
+    },
+    {
+      "id": 739,
+      "family": "GEP",
+      "period": "2014-01",
+      "label": "GEP-2014-01",
+      "track": "GEP",
+      "seq": 9,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-January-2014-gdp-growth.pdf"
+    },
+    {
+      "id": 740,
+      "family": "GEP",
+      "period": "2014-06",
+      "label": "GEP-2014-06",
+      "track": "GEP",
+      "seq": 10,
+      "file": "GEP-GDP-growth-2010-2014.zip",
+      "member": "GEP-June-2014-gdp-growth.pdf"
+    },
+    {
+      "id": 741,
+      "family": "GEP",
+      "period": "2015-01",
+      "label": "GEP-2015-01",
+      "track": "GEP",
+      "seq": 11,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-January-2015-gdp-growth.pdf"
+    },
+    {
+      "id": 742,
+      "family": "GEP",
+      "period": "2015-06",
+      "label": "GEP-2015-06",
+      "track": "GEP",
+      "seq": 12,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-June-2015-gdp-growth.pdf"
+    },
+    {
+      "id": 743,
+      "family": "GEP",
+      "period": "2016-01",
+      "label": "GEP-2016-01",
+      "track": "GEP",
+      "seq": 13,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-January-2016-gdp-growth.pdf"
+    },
+    {
+      "id": 744,
+      "family": "GEP",
+      "period": "2016-06",
+      "label": "GEP-2016-06",
+      "track": "GEP",
+      "seq": 14,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-June-2016-gdp-growth.pdf"
+    },
+    {
+      "id": 745,
+      "family": "GEP",
+      "period": "2017-01",
+      "label": "GEP-2017-01",
+      "track": "GEP",
+      "seq": 15,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-January-2017-gdp-growth.pdf"
+    },
+    {
+      "id": 746,
+      "family": "GEP",
+      "period": "2017-06",
+      "label": "GEP-2017-06",
+      "track": "GEP",
+      "seq": 16,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-June-2017-gdp-growth.pdf"
+    },
+    {
+      "id": 747,
+      "family": "GEP",
+      "period": "2018-01",
+      "label": "GEP-2018-01",
+      "track": "GEP",
+      "seq": 17,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-January-2018-gdp-growth.pdf"
+    },
+    {
+      "id": 748,
+      "family": "GEP",
+      "period": "2018-06",
+      "label": "GEP-2018-06",
+      "track": "GEP",
+      "seq": 18,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-June-2018-gdp-growth.pdf"
+    },
+    {
+      "id": 749,
+      "family": "GEP",
+      "period": "2019-01",
+      "label": "GEP-2019-01",
+      "track": "GEP",
+      "seq": 19,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-January-2019-gdp-growth.pdf"
+    },
+    {
+      "id": 750,
+      "family": "GEP",
+      "period": "2019-06",
+      "label": "GEP-2019-06",
+      "track": "GEP",
+      "seq": 20,
+      "file": "GEP-GDP-growth-2015-2019.zip",
+      "member": "GEP-June-2019-gdp-growth.pdf"
+    },
+    {
+      "id": 751,
+      "family": "GEP",
+      "period": "2020-01",
+      "label": "GEP-2020-01",
+      "track": "GEP",
+      "seq": 21,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-January-2020-gdp-growth.pdf"
+    },
+    {
+      "id": 752,
+      "family": "GEP",
+      "period": "2020-06",
+      "label": "GEP-2020-06",
+      "track": "GEP",
+      "seq": 22,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-June-2020-gdp-growth.pdf"
+    },
+    {
+      "id": 753,
+      "family": "GEP",
+      "period": "2021-01",
+      "label": "GEP-2021-01",
+      "track": "GEP",
+      "seq": 23,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-January-2021-gdp-growth.pdf"
+    },
+    {
+      "id": 754,
+      "family": "GEP",
+      "period": "2021-06",
+      "label": "GEP-2021-06",
+      "track": "GEP",
+      "seq": 24,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-June-2021-gdp-growth.pdf"
+    },
+    {
+      "id": 755,
+      "family": "GEP",
+      "period": "2022-01",
+      "label": "GEP-2022-01",
+      "track": "GEP",
+      "seq": 25,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-January-2022-gdp-growth.pdf"
+    },
+    {
+      "id": 756,
+      "family": "GEP",
+      "period": "2022-06",
+      "label": "GEP-2022-06",
+      "track": "GEP",
+      "seq": 26,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-June-2022-gdp-growth.pdf"
+    },
+    {
+      "id": 757,
+      "family": "GEP",
+      "period": "2023-01",
+      "label": "GEP-2023-01",
+      "track": "GEP",
+      "seq": 27,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-January-2023-gdp-growth.pdf"
+    },
+    {
+      "id": 758,
+      "family": "GEP",
+      "period": "2023-06",
+      "label": "GEP-2023-06",
+      "track": "GEP",
+      "seq": 28,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-June-2023-gdp-growth.pdf"
+    },
+    {
+      "id": 759,
+      "family": "GEP",
+      "period": "2024-01",
+      "label": "GEP-2024-01",
+      "track": "GEP",
+      "seq": 29,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-January-2024-gdp-growth.pdf"
+    },
+    {
+      "id": 760,
+      "family": "GEP",
+      "period": "2024-06",
+      "label": "GEP-2024-06",
+      "track": "GEP",
+      "seq": 30,
+      "file": "GEP-GDP-growth-2020-2024.zip",
+      "member": "GEP-June-2024-gdp-growth.pdf"
+    },
+    {
+      "id": 761,
+      "family": "GEP",
+      "period": "2025-01",
+      "label": "GEP-2025-01",
+      "track": "GEP",
+      "seq": 31,
+      "file": "GEP-January-2025-gdp-growth.pdf",
+      "member": "GEP-January-2025-gdp-growth.pdf"
+    },
+    {
+      "id": 762,
+      "family": "GEP",
+      "period": "2025-06",
+      "label": "GEP-2025-06",
+      "track": "GEP",
+      "seq": 32,
+      "file": "GEP-June-2025-gdp-growth.pdf",
+      "member": "GEP-June-2025-gdp-growth.pdf"
+    },
+    {
+      "id": 763,
+      "family": "GEP",
+      "period": "2026-01",
+      "label": "GEP-2026-01",
+      "track": "GEP",
+      "seq": 33,
+      "file": "GEP-Jan-2026-gdp-growth.pdf",
+      "member": "GEP-Jan-2026-gdp-growth.pdf"
+    },
+    {
+      "id": 764,
+      "family": "GEP",
+      "period": "2026-06",
+      "label": "GEP-2026-06",
+      "track": "GEP",
+      "seq": 34,
+      "file": "GEP-Jun-2026-gdp-growth.pdf",
+      "member": "GEP-Jun-2026-gdp-growth.pdf"
+    }
+  ]
+}

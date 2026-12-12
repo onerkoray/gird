@@ -1,0 +1,16 @@
+[package]
+name = "gird"
+default-run = "gird"
+version = "0.7.0"
+edition = "2024"
+rust-version = "1.90"
+description = "Reproduce source-linked revisions in published global indicators"
+publish = false
+
+[dependencies]
+anyhow = "1.0.100"
+rusqlite = { version = "0.35.0", features = ["bundled"] }
+
+[profile.release]
+strip = true
+lto = "thin"

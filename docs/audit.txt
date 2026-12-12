@@ -1,0 +1,145 @@
+PASS SQLite structure and references
+PASS Seven domains
+PASS Panel size
+PASS Prior expansion cells
+PASS Named source families
+PASS Redistribution perimeter
+PASS IDS gap and WPP reference date break
+PASS Duplicate PWT keys excluded
+PASS No forward debt stocks
+PASS No missing lineage records
+PASS Two named mortality families with shared inputs
+PASS PWT-China-2010-output-8
+PASS PWT-China-2010-output-11
+PASS PWT-Zimbabwe-conflicts
+PASS IDS-Zambia-2017-revision
+PASS GCP-China-2020-revision
+PASS WPP-China-2020-Jan-revision
+PASS PIP-world-2022-parallel-lines
+PASS IGME-2020-threshold-changes
+PASS IGME-2020-disjoint-crossings
+PASS Egypt-IGME-SDG-lineages
+PASS UN-January-population-verified
+PASS Egypt-WPP-under-five-2020
+PASS V-Dem-2015-class-transitions
+PASS SWIID-9.92-observations
+PASS GCP-China-2020-long-delta
+PASS GCP-release-sequence
+PASS EDGAR-China-methane-agriculture
+PASS EDGAR-sector-checks
+PASS UCDP-aggregate-checks
+PASS UCDP-explicit-zeros
+PASS MPD-2010-coverage
+PASS Held-cells
+PASS ICP-2011-overlap
+PASS ICP-2017-overlap
+PASS ICP-China-2017-revision
+PASS ICP-parity-hold
+PASS EO-query-reconciliation
+PASS EO-nonhistorical-leakage
+PASS GEP-2020-June-delta
+PASS GEP-annual-archive
+PASS Growth-three-series
+PASS IDS-2017 release contract
+PASS IDS-2018 release contract
+PASS IDS-2019-12 release contract
+PASS IDS-2021-01 release contract
+PASS IDS-2021-10 release contract
+PASS IDS-2022-12 release contract
+PASS IDS-2023-12 release contract
+PASS IDS-2024-02 release contract
+PASS IDS-2024-12 release contract
+PASS IDS-2025-02 release contract
+PASS IDS-2025-12 release contract
+PASS IDS-2026-11 release contract
+PASS PWT-7.1 release contract
+PASS PWT-8.0 release contract
+PASS PWT-8.1 release contract
+PASS PWT-9.0 release contract
+PASS PWT-9.1 release contract
+PASS PWT-10.0 release contract
+PASS PWT-10.01 release contract
+PASS PWT-11.0 release contract
+PASS WPP-2015 release contract
+PASS WPP-2017 release contract
+PASS WPP-2019 release contract
+PASS WPP-2022 release contract
+PASS WPP-2024 release contract
+PASS V-Dem-10 release contract
+PASS V-Dem-11.1 release contract
+PASS V-Dem-12 release contract
+PASS V-Dem-13 release contract
+PASS V-Dem-14 release contract
+PASS V-Dem-15 release contract
+PASS V-Dem-16 release contract
+PASS SWIID-8.0 release contract
+PASS SWIID-8.1 release contract
+PASS SWIID-8.2 release contract
+PASS SWIID-8.3 release contract
+PASS SWIID-9.0 release contract
+PASS SWIID-9.1 release contract
+PASS SWIID-9.2 release contract
+PASS SWIID-9.3 release contract
+PASS SWIID-9.4 release contract
+PASS SWIID-9.5 release contract
+PASS SWIID-9.6 release contract
+PASS SWIID-9.7 release contract
+PASS SWIID-9.8 release contract
+PASS SWIID-9.9 release contract
+PASS SWIID-9.91 release contract
+PASS SWIID-9.92 release contract
+PASS All 16 table content hashes
+PASS Version 6 additions
+PASS GCB2021v34 release contract
+PASS GCB2022v27 release contract
+PASS GCB2023v28 release contract
+PASS GCB2023v36 release contract
+PASS GCB2023v43 release contract
+PASS GCB2024v17 release contract
+PASS EDGAR-2023 release contract
+PASS EDGAR-2024 release contract
+PASS EDGAR-2025 release contract
+PASS EDGAR-2026 release contract
+PASS UCDP-21.1 release contract
+PASS UCDP-22.1 release contract
+PASS UCDP-23.1 release contract
+PASS UCDP-24.1 release contract
+PASS UCDP-25.1 release contract
+PASS UCDP-26.1 release contract
+PASS MPD-2013 release contract
+PASS MPD-2018 release contract
+PASS MPD-2020 release contract
+PASS MPD-2023 release contract
+PASS No combined geography mapped as single country
+PASS Release chronology
+PASS Coverage identities
+PASS Unique series and edge combinations
+PASS EDGAR reference year
+PASS Source ranges retained
+PASS bca_gdp_bp6 independent statsmodels checks
+PASS ngdp_rpch independent statsmodels checks
+PASS pcpi_pch independent statsmodels checks
+PASS Macro extension size
+PASS Edition graph
+PASS Release records
+PASS GEP summary selection
+PASS ICP selection
+PASS OECD selection
+PASS Printed differences, including unavailable comparators
+PASS No invented early values
+PASS Printed difference residuals
+PASS Symmetric accounting split and missing market component
+PASS Growth cohort signature sensitivity
+PASS Balanced education rank gap
+PASS Eight independent condition sets
+PASS SQL pair ordering ICP_AIC_PPP_PC 2011
+PASS SQL pair ordering ICP_AIC_PPP_PC 2017
+PASS SQL pair ordering ICP_EDUCATION_PPP_PC 2011
+PASS SQL pair ordering ICP_EDUCATION_PPP_PC 2017
+PASS SQL pair ordering ICP_GDP_PPP_PC 2011
+PASS SQL pair ordering ICP_GDP_PPP_PC 2017
+PASS SQL pair ordering ICP_HEALTH_PPP_PC 2011
+PASS SQL pair ordering ICP_HEALTH_PPP_PC 2017
+PASS Independent DuckDB vintage-window results for 11 years
+PASS Parquet series
+PASS DuckDB and SQLite matched on 119 sets of five integer moments

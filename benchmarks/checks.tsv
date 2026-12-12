@@ -1,0 +1,32 @@
+case	expected	query
+PWT-China-2010-output-8	11504292840611900	SELECT nano FROM obs WHERE series='PWT_RGDPNA' AND m49=156 AND yr=2010 AND vid=522
+PWT-China-2010-output-11	13655183000000000	SELECT nano FROM obs WHERE series='PWT_RGDPNA' AND m49=156 AND yr=2010 AND vid=528
+PWT-Zimbabwe-conflicts	12	SELECT count(*) FROM quarantine WHERE iso='ZWE' AND vid=523
+IDS-Zambia-2017-revision	7469935723000	SELECT max(CASE WHEN vid=509 THEN nano END)-max(CASE WHEN vid=502 THEN nano END) FROM obs WHERE m49=894 AND yr=2017 AND series='DT.DOD.DECT.CD'
+GCP-China-2020-revision	-33132041000	SELECT max(CASE WHEN vid=313 THEN nano END)-max(CASE WHEN vid=311 THEN nano END) FROM obs WHERE m49=156 AND yr=2020 AND series='GCP_FOSSIL_CO2'
+WPP-China-2020-Jan-revision	1437825000	SELECT max(CASE WHEN vid=545 THEN nano END)-max(CASE WHEN vid=544 THEN nano END) FROM obs WHERE m49=156 AND yr=2020 AND series='WPP_JAN'
+PIP-world-2022-parallel-lines	2920000000	SELECT max(CASE WHEN vid=431 THEN nano END)-max(CASE WHEN vid=421 THEN nano END) FROM obs WHERE m49=-109 AND yr=2022
+IGME-2020-threshold-changes	3	SELECT sum(crossed) FROM mortality WHERE series='U5MR' AND yr=2020
+IGME-2020-disjoint-crossings	0	SELECT sum(crossed*disjoint) FROM mortality WHERE series='U5MR' AND yr=2020
+Egypt-IGME-SDG-lineages	1	SELECT count(distinct producer) FROM distribution_check WHERE series IN ('U5MR','SH_DYN_MORT') AND iso='EGY' AND yr=2020
+UN-January-population-verified	17316	SELECT count(*) FROM obs JOIN un_reference USING(m49,yr) WHERE vid=545 AND series='WPP_JAN' AND jan_persons*1000=nano
+Egypt-WPP-under-five-2020	19355000000	SELECT u5_nano FROM un_reference WHERE m49=818 AND yr=2020
+V-Dem-2015-class-transitions	13	SELECT count(*) FROM obs a JOIN obs b USING(m49,yr,series) WHERE a.vid=551 AND b.vid=557 AND a.yr=2015 AND a.series='v2x_regime' AND a.m49>0 AND a.nano!=b.nano
+SWIID-9.92-observations	13148	SELECT count(*) FROM obs WHERE vid=586
+GCP-China-2020-long-delta	204673470000	SELECT b.nano-a.nano FROM obs a JOIN obs b USING(series,m49,yr) WHERE a.series='GCP_FOSSIL_CO2' AND a.vid=601 AND b.vid=313 AND a.m49=156 AND a.yr=2020
+GCP-release-sequence	601	SELECT vid FROM route WHERE track='GCP' AND seq=1
+EDGAR-China-methane-agriculture	486516554877	SELECT nano FROM obs WHERE series='EDGAR_CH4_AGRICULTURE' AND vid=614 AND m49=156 AND yr=2020
+EDGAR-sector-checks	44036	SELECT sum(n) FROM reconciliations WHERE check_name='sector_reconciliation'
+UCDP-aggregate-checks	187272	SELECT sum(n) FROM reconciliations WHERE check_name LIKE 'official_%'
+UCDP-explicit-zeros	150	SELECT count(*) FROM obs WHERE vid=626 AND series='UCDP_SB' AND yr=2020 AND nano=0
+MPD-2010-coverage	165	SELECT count(*) FROM obs WHERE vid=634 AND yr=2010 AND series='MPD_PC_2011'
+Held-cells	119	SELECT count(*) FROM quality
+ICP-2011-overlap	187	SELECT count(*) FROM matched WHERE series='ICP_GDP_PPP_PC' AND yr=2011
+ICP-2017-overlap	184	SELECT count(*) FROM matched WHERE series='ICP_GDP_PPP_PC' AND yr=2017
+ICP-China-2017-revision	600446173183	SELECT new_n-old_n FROM matched WHERE series='ICP_GDP_PPP_PC' AND m49=156 AND yr=2017
+ICP-parity-hold	0	SELECT count(*) FROM eligible WHERE series='ICP_GDP_PPP'
+EO-query-reconciliation	16374	SELECT sum(n) FROM reconciliations WHERE check_name='gdp_cross_query'
+EO-nonhistorical-leakage	0	SELECT count(*) FROM eligible e JOIN vintage v ON v.id=e.old_id WHERE e.series='EO_GDPV_ANNPCT' AND e.yr>=cast(v.period as int)
+GEP-2020-June-delta	-7700000000	SELECT new_n-old_n FROM matched WHERE series='GEP_GDP' AND yr=2020 AND m49=-109 AND new_id=752
+GEP-annual-archive	34	SELECT count(*) FROM vintage WHERE family='GEP'
+Growth-three-series	3	SELECT count(distinct producer) FROM distribution_check WHERE iso='USA' AND yr=2025 AND series IN ('ngdp_rpch','EO_GDPV_ANNPCT','GEP_GDP')

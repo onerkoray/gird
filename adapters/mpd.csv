@@ -1,0 +1,183 @@
+column,source_name,iso
+1,Austria,AUT
+2,Belgium,BEL
+3,Denmark,DNK
+4,Finland,FIN
+5,France,FRA
+6,Germany,DEU
+7,(Centre-   North)           Italy,ITA
+8,Holland/     Netherlands,NLD
+9,Norway,NOR
+10,Sweden,SWE
+11,Switzerland,CHE
+12,England/GB/UK,GBR
+13,12 W. Europe,
+14,Ireland,IRL
+15,Greece,GRC
+16,Portugal,PRT
+17,Spain,ESP
+18,14 small WEC,
+19,30 W. Europe,
+20,Australia,AUS
+21,N. Zealand,NZL
+22,Canada,CAN
+23,USA,USA
+24,W. Offshoots,
+25,Albania,ALB
+26,Bulgaria,BGR
+27,Czecho-slovakia,
+28,Hungary,HUN
+29,Poland,POL
+30,Romania,ROU
+31,Yugoslavia,
+32,7 E. Europe,
+33,Bosnia,BIH
+34,Croatia,HRV
+35,Macedonia,MKD
+36,Slovenia,SVN
+37,Montenegro,MNE
+38,Serbia,SRB
+39,Kosovo,
+40,F. Yugoslavia,
+41,Czech Rep.,CZE
+42,Slovakia,SVK
+43,F. Czecho-slovakia,
+44,Armenia,ARM
+45,Azerbaijan,AZE
+46,Belarus,BLR
+47,Estonia,EST
+48,Georgia,GEO
+49,Kazakhstan,KAZ
+50,Kyrgyzstan,KGZ
+51,Latvia,LVA
+52,Lithuania,LTU
+53,Moldova,MDA
+54,Russia,RUS
+55,Tajikistan,TJK
+56,Turk-menistan,TKM
+57,Ukraine,UKR
+58,Uzbekistan,UZB
+59,F. USSR,
+60,Argentina,ARG
+61,Brazil,BRA
+62,Chile,CHL
+63,Colombia,COL
+64,Mexico,MEX
+65,Peru,PER
+66,Uruguay,URY
+67,Venezuela,VEN
+68,8 L. America,
+69,Bolivia,BOL
+70,Costa Rica,CRI
+71,Cuba,CUB
+72,Dominican Rep.,DOM
+73,Ecuador,ECU
+74,El Salvador,SLV
+75,Guatemala,GTM
+76,Haïti,HTI
+77,Honduras,HND
+78,Jamaica,JAM
+79,Nicaragua,NIC
+80,Panama,PAN
+81,Paraguay,PRY
+82,Puerto Rico,PRI
+83,T. & Tobago,TTO
+84,15 L. America,
+85,21 Caribbean,
+86,L. America,
+87,China,CHN
+88,India,IND
+89,Indonesia (Java before 1880),IDN
+90,Japan,JPN
+91,Philippines,PHL
+92,S. Korea,KOR
+93,Thailand,THA
+94,Taiwan,
+95,Bangladesh,BGD
+96,Burma,MMR
+97,Hong Kong,HKG
+98,Malaysia,MYS
+99,Nepal,NPL
+100,Pakistan,PAK
+101,Singapore,SGP
+102,Sri Lanka,LKA
+103,16 E. Asia,
+104,Afghanistan,AFG
+105,Cambodia,KHM
+106,Laos,LAO
+107,Mongolia,MNG
+108,North Korea,PRK
+109,Vietnam,VNM
+110,24 Sm. E. Asia,
+111,30 E. Asia,
+112,Bahrain,BHR
+113,Iran,IRN
+114,Iraq,IRQ
+115,Israel,ISR
+116,Jordan,JOR
+117,Kuwait,KWT
+118,Lebanon,LBN
+119,Oman,OMN
+120,Qatar,QAT
+121,Saudi Arabia,SAU
+122,Syria,SYR
+124,UAE,ARE
+125,Yemen,YEM
+126,W. Bank & Gaza,
+127,15 W. Asia,
+128,Asia,
+129,Algeria,DZA
+130,Angola,AGO
+131,Benin,BEN
+132,Botswana,BWA
+133,Burkina Faso,BFA
+134,Burundi,BDI
+135,Cameroon,CMR
+136,Cape Verde,CPV
+137,Centr. Afr. Rep.,CAF
+138,Chad,TCD
+139,Comoro Islands,COM
+140,Congo 'Brazzaville',COG
+141,Côte d'Ivoire,CIV
+142,Djibouti,DJI
+143,Egypt,EGY
+144,Equatorial Guinea,GNQ
+145,Eritrea & Ethiopia,
+146,Gabon,GAB
+147,Gambia,GMB
+148,Ghana,GHA
+149,Guinea,GIN
+150,Guinea Bissau,GNB
+151,Kenya,KEN
+152,Lesotho,LSO
+153,Liberia,LBR
+154,Libya,LBY
+155,Madagascar,MDG
+156,Malawi,MWI
+157,Mali,MLI
+158,Mauritania,MRT
+159,Mauritius,MUS
+160,Morocco,MAR
+161,Mozambique,MOZ
+162,Namibia,NAM
+163,Niger,NER
+164,Nigeria,NGA
+165,Rwanda,RWA
+166,Sao Tomé & Principe,STP
+167,Senegal,SEN
+168,Seychelles,SYC
+169,Sierra Leone,SLE
+170,Somalia,SOM
+171,Cape Colony/ South Africa,ZAF
+172,Sudan,SDN
+173,Swaziland,SWZ
+174,Tanzania,TZA
+175,Togo,TGO
+176,Tunisia,TUN
+177,Uganda,UGA
+178,Congo-Kinshasa,COD
+179,Zambia,ZMB
+180,Zimbabwe,ZWE
+181,3 Small Afr.,
+182,Total Africa,
+184,Total World,

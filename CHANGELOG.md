@@ -1,0 +1,24 @@
+# Change log
+
+## 0.7.0 · 12 December 2026
+
+- Added 149,713 observations from four ICP rounds, six OECD outlooks and 34 World Bank outlooks.
+- Extended the read-only Rust client with revisions and a three-publisher growth comparison.
+- Added source replay, printed difference checks, fixed-sample rank sensitivity and nine analytic tables.
+- Combined the source, executables, SQLite, Parquet, new raw inputs and Research Note 04 in one archive.
+
+## 0.6.0 · 12 December 2026
+
+- Added 20 selected editions and 859,232 observations. GCP now spans nine releases. EDGAR, UCDP and MPD are new publication families.
+- Introduced history and as-of queries, explicit missing cells, chronology by release date, and a quality hold policy.
+- Split source record changes from contextual metadata changes. Consumers of the old changes view should update column names.
+- Added an offline reconstruction path, cross-format validation, 13 analysis tables and Research Note 03.
+
+
+## 0.5.0 · 12 December 2026
+
+- Introduced five acquisition adapters and 48 releases with 696,014 additional panel observations. Added a separate UN workbook reference.
+- Recorded production mechanisms, redistribution channels and comparison policies for 63 series across seven domains.
+- Added a Rust query client, a separate statistical pipeline and a partitioned Parquet export. The 0.4.0 client and its CLI are not distributed in this source tree.
+- Restricted the changes view to historical, admissible comparisons. The view has fewer columns than its 0.4.0 counterpart. The lower-level adjacent view retains the prior diagnostic fields.
+- Added 20 result tables and checks for source identity, accounting, inference and cross-format consistency. See docs/VALIDATION.md.

@@ -1,0 +1,277 @@
+[
+  {
+    "id": 601,
+    "adapter": "gcp",
+    "label": "GCB2021v34",
+    "period": "2021-10-14",
+    "files": [
+      {
+        "name": "g2021v34.csv",
+        "url": "https://zenodo.org/records/5569235/files/GCB2021v34_MtCO2_flat.csv",
+        "sha256": "e058d008ea4b1a196dfc7d3f2836ae4bff172d1aa49a7ece3c82f14a24088503"
+      }
+    ]
+  },
+  {
+    "id": 602,
+    "adapter": "gcp",
+    "label": "GCB2022v27",
+    "period": "2022-10-17",
+    "files": [
+      {
+        "name": "g2022v27.csv",
+        "url": "https://zenodo.org/records/7215364/files/GCB2022v27_MtCO2_flat.csv",
+        "sha256": "42658082b257b52d7d5d62b38ee28cbc8035e6b8fcce09153e27510a14892065"
+      }
+    ]
+  },
+  {
+    "id": 603,
+    "adapter": "gcp",
+    "label": "GCB2023v28",
+    "period": "2023-11-02",
+    "files": [
+      {
+        "name": "GCB23.csv",
+        "url": "https://zenodo.org/records/10065794/files/GCB2023v28_MtCO2_flat.csv",
+        "sha256": "ef2ba23074e3fa9461fb93f0f3a5b3b726fc71501c61ad7e26fcb3dd0c7b78d1"
+      }
+    ]
+  },
+  {
+    "id": 604,
+    "adapter": "gcp",
+    "label": "GCB2023v36",
+    "period": "2023-11-21",
+    "files": [
+      {
+        "name": "g2023v36.csv",
+        "url": "https://zenodo.org/records/10177738/files/GCB2023v36_MtCO2_flat.csv",
+        "sha256": "153a5383d601beba1508cce9e2b255a072756ec7c72917ee02b533e7cb682e37"
+      }
+    ]
+  },
+  {
+    "id": 605,
+    "adapter": "gcp",
+    "label": "GCB2023v43",
+    "period": "2024-01-24",
+    "files": [
+      {
+        "name": "g2023v43.csv",
+        "url": "https://zenodo.org/records/10562476/files/GCB2023v43_MtCO2_flat.csv",
+        "sha256": "5bd1bdab642221609a954024947656035cbda8ee99a08f278fc1c031e85d0490"
+      }
+    ]
+  },
+  {
+    "id": 606,
+    "adapter": "gcp",
+    "label": "GCB2024v17",
+    "period": "2024-10-23",
+    "files": [
+      {
+        "name": "g2024v17.csv",
+        "url": "https://zenodo.org/records/13981696/files/GCB2024v17_MtCO2_flat.csv",
+        "sha256": "fdd271c93e6fa40b84571645acfaee06299012f1ab6c044ee130180b89bc3463"
+      }
+    ]
+  },
+  {
+    "id": 611,
+    "adapter": "edgar",
+    "label": "EDGAR-2023",
+    "period": "2023",
+    "files": [
+      {
+        "name": "ghg2023.xlsx",
+        "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGARv8.0_FT2022_GHG_booklet_2023.xlsx",
+        "sha256": "53846c6f6c76e07710f5ad273962d28658e66795717de766ea3927878b58b4c6"
+      }
+    ]
+  },
+  {
+    "id": 612,
+    "adapter": "edgar",
+    "label": "EDGAR-2024",
+    "period": "2024",
+    "files": [
+      {
+        "name": "ghg2024.xlsx",
+        "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGAR_2024_GHG_booklet_2024.xlsx",
+        "sha256": "769803bb2d3c9535123f69c7b4d15d38030efe77e237b85867a2c0de3726edec"
+      }
+    ]
+  },
+  {
+    "id": 613,
+    "adapter": "edgar",
+    "label": "EDGAR-2025",
+    "period": "2025",
+    "files": [
+      {
+        "name": "ghg2025.xlsx",
+        "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGAR_2025_GHG_booklet_2025.xlsx",
+        "sha256": "8bd6b8a405b9c40548d8df11d06aaed8838d31acce1d4dee1cb858d7eade3597"
+      }
+    ]
+  },
+  {
+    "id": 614,
+    "adapter": "edgar",
+    "label": "EDGAR-2026",
+    "period": "2026",
+    "files": [
+      {
+        "name": "ghg2026.xlsx",
+        "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGAR_2026_GHG_booklet_2026.xlsx",
+        "sha256": "bb77a0da5735925b3a6a64be63dade9e71b57174d5ec6c7eff872274df00f88c"
+      }
+    ]
+  },
+  {
+    "id": 621,
+    "adapter": "ucdp",
+    "label": "UCDP-21.1",
+    "period": "2021",
+    "files": [
+      {
+        "name": "ged21.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged211-csv.zip",
+        "sha256": "2cd62e39db0f49b784ecd1d48c364191c78afc9d5fb1bd9f6b6dda55dcd59afd"
+      }
+    ]
+  },
+  {
+    "id": 622,
+    "adapter": "ucdp",
+    "label": "UCDP-22.1",
+    "period": "2022",
+    "files": [
+      {
+        "name": "ged22.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged221-csv.zip",
+        "sha256": "1741045a14a59e2ddbe9de4a190a7ef5b68d60d57be7e94178aff2e926a59f0d"
+      }
+    ]
+  },
+  {
+    "id": 623,
+    "adapter": "ucdp",
+    "label": "UCDP-23.1",
+    "period": "2023",
+    "files": [
+      {
+        "name": "ged23.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged231-csv.zip",
+        "sha256": "9aa082f9e1f62da5ea3245c39b1cee45daab6dc8b3a17fb0f0cdae9ba13ce6f7"
+      }
+    ]
+  },
+  {
+    "id": 624,
+    "adapter": "ucdp",
+    "label": "UCDP-24.1",
+    "period": "2024",
+    "files": [
+      {
+        "name": "ged24.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged241-csv.zip",
+        "sha256": "202e84f3bc91f085b2a886959cbbdeed9d381d758ee897b68520f59ea631c760"
+      },
+      {
+        "name": "cy24.zip",
+        "url": "https://ucdp.uu.se/downloads/organizedviolencecy/organizedviolencecy-241-csv.zip",
+        "sha256": "00410bdb65023d1bc8799f47f188677965046bb73447ee33094782db30076260"
+      }
+    ]
+  },
+  {
+    "id": 625,
+    "adapter": "ucdp",
+    "label": "UCDP-25.1",
+    "period": "2025",
+    "files": [
+      {
+        "name": "ged25.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged251-csv.zip",
+        "sha256": "e256f1fb20a579d8b2f910e5bae212f486d3002adaa2e4359ace740c737da05d"
+      },
+      {
+        "name": "cy25.zip",
+        "url": "https://ucdp.uu.se/downloads/organizedviolencecy/organizedviolencecy-251-csv.zip",
+        "sha256": "564ce9a33652a5d7adef30f00ce6ac86411dedbcc10ef60ca9bdfbfeb9fea917"
+      }
+    ]
+  },
+  {
+    "id": 626,
+    "adapter": "ucdp",
+    "label": "UCDP-26.1",
+    "period": "2026",
+    "files": [
+      {
+        "name": "ged26.zip",
+        "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+        "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+      },
+      {
+        "name": "cy26.zip",
+        "url": "https://ucdp.uu.se/downloads/organizedviolencecy/organizedviolencecy-261-csv.zip",
+        "sha256": "66910888f5653af42776d2debc1d72fe527559e7f7fc82e69b7c8771467f2d34"
+      }
+    ]
+  },
+  {
+    "id": 631,
+    "adapter": "mpd",
+    "label": "MPD-2013",
+    "period": "2013",
+    "files": [
+      {
+        "name": "mpd_2013-01.xlsx",
+        "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/data/mpd_2013-01.xlsx",
+        "sha256": "f73eb66e8ea7431f2ab856c445995389072b42dda68254357d20e1352569312a"
+      }
+    ]
+  },
+  {
+    "id": 632,
+    "adapter": "mpd",
+    "label": "MPD-2018",
+    "period": "2018",
+    "files": [
+      {
+        "name": "mpd2018.xlsx",
+        "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/data/mpd2018.xlsx",
+        "sha256": "c6fa87b3044823114e7c9cbfe0fb3b48c4d00163cd17f1198b9d3ae39fe87d78"
+      }
+    ]
+  },
+  {
+    "id": 633,
+    "adapter": "mpd",
+    "label": "MPD-2020",
+    "period": "2020",
+    "files": [
+      {
+        "name": "mpd2020.xlsx",
+        "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/data/mpd2020.xlsx",
+        "sha256": "d20853c2e0930d6855fb6d8138da11f24fcf313d234e2db9773ea1f551adfec3"
+      }
+    ]
+  },
+  {
+    "id": 634,
+    "adapter": "mpd",
+    "label": "MPD-2023",
+    "period": "2024",
+    "files": [
+      {
+        "name": "mp2.xlsx",
+        "url": "https://dataverse.nl/api/access/datafile/421302",
+        "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6"
+      }
+    ]
+  }
+]
