@@ -1,10 +1,41 @@
 # Global Indicator Revision Database
 
-**Research snapshot 0.7.0 · 12 December 2026**
+[![Snapshot contracts](https://github.com/onerkoray/gird/actions/workflows/contracts.yml/badge.svg)](https://github.com/onerkoray/gird/actions/workflows/contracts.yml)
+[![Code license](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
+[![Cite GIRD](https://img.shields.io/badge/cite-CITATION.cff-28766a)](CITATION.cff)
+
+**Research snapshot 0.9.0 · 12 December 2026**
 
 GIRD follows estimates for a fixed place and reference year across successive publications. The Rust client queries a local SQLite database in read-only mode. The Python modules handle acquisition, statistical analysis and Parquet conversion. Source locks and observation locators let researchers challenge individual estimates.
 
-The version 9 panel contains 6,929,788 observations across 147 series and 13 domains. It tracks 369 edition records in 38 sequences with 331 adjacent edges. Version 9 adds 55 snapshots of the ILO modelled estimates, recovered from the DBnomics git archive; see [docs/V9.md](docs/V9.md). Version 8 adds 27 annual editions of the World Bank WDI Database Archives (education, labour, energy, environment, food and trade among them) and 10 PRIMAP-hist emission releases; see [docs/V8.md](docs/V8.md). The distributed 0.7 snapshot holds 3,482,856 observations across 119 series. These include separate category files from the same publisher. The 17 publication families outside the SDG channel can share institutions, data and models. SDG redistributions account for 973,367 observations. A separate UN reference table holds 17,316 rows.
+## Start with the source
+
+This repository contains the read-only client, acquisition and analysis code, source manifests, documentation and tests. The SQLite database, Parquet files, publisher inputs and prebuilt applications are distributed separately. No GIRD dataset DOI has been issued.
+
+With Rust 1.90 or newer, run the client tests and view the available queries without downloading the data.
+
+~~~sh
+cargo test --locked
+cargo run --locked -- --help
+~~~
+
+With a version 9 database, compare the estimates of unemployment in South Africa for 2019. Set the database path to your local copy.
+
+~~~sh
+cargo run --release --locked -- --db ../data/gird.sqlite compare-producers unemployment ZAF 2019
+~~~
+
+The two channels can repeat the same estimate. For example, the June 2019 WDI edition matches all 5,022 comparable unemployment observations in the February 2019 ILO snapshot. See the [lineage method](docs/V9.md) before treating estimates as independent.
+
+## Snapshot coverage
+
+| Observations | Series | Domains | Edition records | Analysis tables |
+| ---: | ---: | ---: | ---: | ---: |
+| 6,929,788 | 147 | 13 | 369 | 46 |
+
+Of the 369 edition records, 365 have observations in the panel. The four MPI8 records for 2023–2026 have no linked observations. The edition records form 38 sequences with 331 adjacent edges.
+
+[Version 9](docs/V9.md) adds 55 snapshots of ILO modelled estimates from the DBnomics Git archive. [Version 8](docs/V8.md) added 27 WDI archive editions and 10 PRIMAP-hist releases. The ICP result below uses the earlier, fixed research sample.
 
 ## Research result
 
@@ -12,7 +43,7 @@ Of 14,535 pairs of economies, 1,137 changed order between the two ICP estimates 
 
 ## Build versions 8 and 9 locally
 
-The version 8 build needs only the Python standard library and the published 0.7 database.
+The version 8 build needs only the Python standard library and the locked 0.7 database.
 
 ~~~sh
 python fetch_v8.py ../inputs-v8                       # WDI archive (World Bank API) and PRIMAP-hist (Zenodo)
@@ -32,7 +63,7 @@ Publishers keep their own histories. The World Bank's WDI Database Archives hold
 
 ## Use the combined distribution
 
-The repository lives in the source folder. Its siblings are data, inputs and parquet. Run START.cmd from the extracted root on Windows x64. The following examples use PowerShell from the data folder. On Linux x86-64, use ./gird in place of .\gird.exe.
+In the full offline package, the repository files are under `source/`. Its siblings are data, inputs and parquet. Run START.cmd from the extracted root on Windows x64. The following examples use PowerShell from the data folder. On Linux x86-64, use ./gird in place of .\gird.exe.
 
 ~~~powershell
 .\gird.exe benchmarks

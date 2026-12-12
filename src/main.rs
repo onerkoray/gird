@@ -1,4 +1,4 @@
-//! Read-only research client for the GIRD 0.7 snapshot.
+//! Read-only research client for GIRD snapshots.
 use anyhow::{Context, Result, bail, ensure};
 use rusqlite::{Connection, OpenFlags, params};
 use std::io::Write;

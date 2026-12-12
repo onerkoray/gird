@@ -9,6 +9,7 @@ license = "Apache-2.0"
 authors = ["Koray Öner"]
 keywords = ["statistics", "data-revisions", "vintages", "economics", "reproducibility"]
 categories = ["command-line-utilities", "science"]
+repository = "https://github.com/onerkoray/gird"
 publish = false
 
 [dependencies]
