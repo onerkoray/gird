@@ -1,6 +1,6 @@
 # Change log
 
-## 0.9.0 · unreleased
+## 0.9.0 · 12 December 2026
 
 - ILO modelled estimates as a primary source: 55 snapshots (July 2018 to December 2023) of the unemployment rate (15+ and 15–24), the labour force participation rate and the employment-to-population ratio, read from the DBnomics git archive of ILOSTAT. 470,182 observations.
 - Snapshots are kept per commit because ILO edition labels do not identify a fixed set of values.
