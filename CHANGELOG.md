@@ -1,5 +1,12 @@
 # Change log
 
+## Unreleased
+
+- Added Apache-2.0 licence, citation and security files and Cargo metadata.
+- Documented the two economies outside the fixed ICP sample and the 173-economy result.
+- Stated the leave-one-out range instead of a robustness claim and placed GIRD next to the WDI Database Archives and ALFRED.
+- Added related work: Johnson et al. (2013) and Deaton and Aten (2017).
+
 ## 0.7.0 · 12 December 2026
 
 - Added 149,713 observations from four ICP rounds, six OECD outlooks and 34 World Bank outlooks.

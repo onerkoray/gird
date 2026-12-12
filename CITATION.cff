@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "Cite the software and the snapshot version you used. Cite the original publishers for any figure taken from their releases."
+title: "GIRD: Global Indicator Revision Database"
+type: software
+authors:
+  - family-names: "Öner"
+    given-names: "Koray"
+    orcid: "https://orcid.org/0009-0005-8730-3577"
+license: Apache-2.0
+version: 0.7.0
+date-released: "2026-12-12"
+abstract: "GIRD follows estimates for a fixed place and reference year across successive publications from international producers. Every observation keeps the hash of its source file and a locator inside it."
+keywords:
+  - data revisions
+  - vintages
+  - real-time data
+  - purchasing power parities
+  - International Comparison Program
+  - reproducibility
+references:
+  - type: article
+    title: "Is newer better? Penn World Table revisions and their impact on growth estimates"
+    authors:
+      - family-names: Johnson
+        given-names: Simon
+      - family-names: Larson
+        given-names: William
+      - family-names: Papageorgiou
+        given-names: Chris
+      - family-names: Subramanian
+        given-names: Arvind
+    journal: "Journal of Monetary Economics"
+    volume: 60
+    issue: 2
+    start: 255
+    end: 274
+    year: 2013
+  - type: article
+    title: "Trying to Understand the PPPs in ICP 2011: Why Are the Results So Different?"
+    authors:
+      - family-names: Deaton
+        given-names: Angus
+      - family-names: Aten
+        given-names: Bettina
+    journal: "American Economic Journal: Macroeconomics"
+    volume: 9
+    issue: 1
+    start: 243
+    end: 264
+    year: 2017
+    doi: "10.1257/mac.20150153"

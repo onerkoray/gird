@@ -5,6 +5,10 @@ version = "0.7.0"
 edition = "2024"
 rust-version = "1.90"
 description = "Reproduce source-linked revisions in published global indicators"
+license = "Apache-2.0"
+authors = ["Koray Öner"]
+keywords = ["statistics", "data-revisions", "vintages", "economics", "reproducibility"]
+categories = ["command-line-utilities", "science"]
 publish = false
 
 [dependencies]

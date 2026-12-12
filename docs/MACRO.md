@@ -26,6 +26,10 @@ The sum equals Y minus X up to rounding. The conversion term uses an implied rat
 
 Within each category and benchmark year, ranks use descending values and average ties. A pair is reversed when the product of its two signed differences is negative. The denominator excludes ties at either endpoint. The primary robustness exercise fixes membership across eight category-year comparisons. Each economy is removed once from all comparisons. The resulting range describes influence. Pair counts cannot be treated as independent binomial observations. No inference about service quality follows from expenditure ranks.
 
+Argentina and Guyana have 2011 GDP but no 2011 values for consumption, health or education in either round, so they leave the fixed sample of 171 economies. Using every economy present in all four 2017 categories in both rounds (173), the 2017 shares are 1.94% for GDP, 3.21% for individual consumption, 5.73% for health and 7.82% for education, each out of 14,878 untied pairs. The ordering of the four categories does not change.
+
+Earlier work studied the same mechanism from other angles. Johnson, Larson, Papageorgiou and Subramanian (2013, *Journal of Monetary Economics* 60(2), 255–274) show that growth rates differ across Penn World Table versions built from similar data. Deaton and Aten (2017, *American Economic Journal: Macroeconomics* 9(1), 243–264) trace the gap between ICP 2005 and ICP 2011 to the linking of regions. GIRD does not explain revisions. It records which pairwise comparisons change and keeps every value traceable to the publisher's file.
+
 ## OECD Economic Outlook
 
 The six fixed SDMX flows EO-114 through EO-119 cover November 2023 to June 2026. EO codes preserve OECD measure names. GDPV, CPV, ITV, XGSV, MGSV and PGDP growth fields use annual percentage changes. UNR uses percent of the labour force. CBGDPR and GGFLQ use percent of GDP. Each vintage has an independent query for its GDP column against the same publisher. The comparison covers 16,374 original rows, including aggregates excluded from the research panel. This checks extraction consistency. Both queries can inherit the same upstream error.

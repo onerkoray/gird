@@ -8,7 +8,11 @@ The panel contains 3,482,856 observations across 119 series and seven domains. I
 
 ## Research result
 
-Of 14,535 pairs of economies, 1,137 changed order between the two ICP estimates of 2017 education expenditure per person. For GDP per person, 272 pairs changed order. Both measures use PPP-based values for the same 171 economies. The difference survives removing any one economy. See [the study design](docs/MACRO.md) and Research Note 04 in the full distribution.
+Of 14,535 pairs of economies, 1,137 changed order between the two ICP estimates of 2017 education expenditure per person. For GDP per person, 272 pairs changed order. Both measures use PPP-based values for the same 171 economies. Removing any one economy moves the education minus GDP gap between 5.51 and 6.07 percentage points. The full-sample gap is 5.95 points. Argentina and Guyana lack 2011 values for three of the four categories and are outside the fixed sample; see the study design for the 173-economy result. See [the study design](docs/MACRO.md) and Research Note 04 in the full distribution.
+
+## How GIRD relates to existing archives
+
+Publishers keep their own histories. The World Bank's WDI Database Archives hold earlier WDI releases, and ALFRED keeps vintages of mostly United States series. Each covers one publisher. GIRD joins editions from several international producers in one schema. Every observation stores the SHA-256 of its source file and a locator inside it, so a single value can be checked against the file it came from. Comparisons across producers follow written admission rules rather than code-name matches.
 
 ## Use the combined distribution
 
