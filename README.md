@@ -1,5 +1,8 @@
 # Global Indicator Revision Database
 
+<!-- project-logo -->
+<img src="brand/logo.svg" alt="GIRD logo" width="72">
+
 [![Snapshot contracts](https://github.com/onerkoray/gird/actions/workflows/contracts.yml/badge.svg)](https://github.com/onerkoray/gird/actions/workflows/contracts.yml)
 [![Code license](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
 [![Cite GIRD](https://img.shields.io/badge/cite-CITATION.cff-28766a)](CITATION.cff)
