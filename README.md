@@ -8,9 +8,17 @@
 
 GIRD follows estimates for a fixed place and reference year across successive publications. The Rust client queries a local SQLite database in read-only mode. The Python modules handle acquisition, statistical analysis and Parquet conversion. Source locks and observation locators let researchers challenge individual estimates.
 
+## Explore the public data
+
+[Open the dashboard](https://gird.korayoner.dev/) · [Download R8 ZIP (12.8 MB)](https://zenodo.org/records/25162320/files/GIRD-0.9.0-main-r8.zip?download=1) · [Source credits and reuse terms](https://zenodo.org/records/25162320/files/GIRD-0.9.0-main-r8-NOTICES.txt?download=1)
+
+The R8 release contains 2,156,714 annual observations across 81 series and 155 edition records. The ZIP contains CSV files for the dashboard’s local reader. The full SQLite snapshot described below is a separate distribution. IMF WEO is excluded from R8.
+
+Cite [Öner, Koray (2026). Global Indicator Revision Database (GIRD) — selected series, 0.9.0 revision 8. Zenodo. DOI 10.5281/zenodo.25162320](https://doi.org/10.5281/zenodo.25162320) and the original editions used. Keep the component-specific notices with the data.
+
 ## Start with the source
 
-This repository contains the read-only client, acquisition and analysis code, source manifests, documentation and tests. The SQLite database, Parquet files, publisher inputs and prebuilt applications are distributed separately. No GIRD dataset DOI has been issued.
+This repository contains the read-only client, acquisition and analysis code, source manifests, documentation and tests. The SQLite database, Parquet files, publisher inputs and prebuilt applications are distributed separately.
 
 With Rust 1.90 or newer, run the client tests and view the available queries without downloading the data.
 
@@ -112,4 +120,4 @@ ORDER BY period;
 
 ## Evidence and reuse
 
-See the [architecture](docs/ARCHITECTURE.md), [earlier methods](docs/METHODS.md), [source credits](docs/SOURCES.md), [experiments](benchmarks/README.md) and [validation](docs/VALIDATION.md). The archive is a selected research sample. It has no registered GIRD DOI, external peer review or institutional endorsement. Preserve the underlying publishers' credits, terms and version identifiers. No blanket licence is granted over third-party materials.
+See the [architecture](docs/ARCHITECTURE.md), [earlier methods](docs/METHODS.md), [source credits](docs/SOURCES.md), [experiments](benchmarks/README.md) and [validation](docs/VALIDATION.md). The archive is a selected research sample. The Zenodo DOI identifies the R8 selection only. The archive has no external peer review or institutional endorsement. Preserve the underlying publishers' credits, terms and version identifiers. No blanket licence is granted over third-party materials.
