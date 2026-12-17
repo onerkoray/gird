@@ -19,6 +19,8 @@ The R8 release contains 2,156,714 annual observations across 81 series and 155 e
 
 Cite [Öner, Koray (2026). Global Indicator Revision Database (GIRD) — selected series, 0.9.0 revision 8. Zenodo. DOI 10.5281/zenodo.25162320](https://doi.org/10.5281/zenodo.25162320) and the original editions used. Keep the component-specific notices with the data.
 
+GIRD 0.9.0 source code · Software Heritage [`swh:1:rev:cc96972da0fffc060a7b24a84cdf67b675e71bcc`](https://archive.softwareheritage.org/swh:1:rev:cc96972da0fffc060a7b24a84cdf67b675e71bcc/)
+
 ## Start with the source
 
 This repository contains the read-only client, acquisition and analysis code, source manifests, documentation and tests. The SQLite database, Parquet files, publisher inputs and prebuilt applications are distributed separately.
