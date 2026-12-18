@@ -14,7 +14,7 @@ publish = false
 
 [dependencies]
 anyhow = "1.0.100"
-rusqlite = { version = "0.35.0", features = ["bundled"] }
+rusqlite = { version = "0.41.0", features = ["bundled"] }
 
 [profile.release]
 strip = true
