@@ -39,7 +39,11 @@ fn table(db: &Connection, q: &str, p: impl rusqlite::Params) -> Result<()> {
     use rusqlite::types::ValueRef::*;
     let mut st = db.prepare(q)?;
     let n = st.column_count();
-    writeln!(std::io::stdout().lock(), "{}", st.column_names().join("\t"))?;
+    let mut headers = Vec::with_capacity(n);
+    for i in 0..n {
+        headers.push(st.column_name(i)?);
+    }
+    writeln!(std::io::stdout().lock(), "{}", headers.join("\t"))?;
     let mut cur = st.query(p)?;
     let mut count = 0;
     while let Some(row) = cur.next()? {
